@@ -1,0 +1,37 @@
+Building ChallengeMonodromy
+⚠ [8655/8656] Replayed ChallengeMonodromy
+warning: ChallengeMonodromy.lean:43:8: declaration uses `sorry`
+warning: ChallengeMonodromy.lean:53:8: declaration uses `sorry`
+Build completed successfully (8656 jobs).
+Exporting #[Nat, String, String.mk, Char, Char.ofNat, List, Quot, Quot.mk, Quot.lift, Quot.ind, PermutohedronCover.meridian_root_path_lifting_is_transposition, PermutohedronCover.large_circle_root_path_lifting_is_nCycle, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList] from ChallengeMonodromy
+Building PermutohedronSolution
+⚠ [8700/8717] Replayed PermutohedronCover.CoveringNumbers
+warning: PermutohedronCover/CoveringNumbers.lean:45:4: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:62:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:85:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:100:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [pairHyperplane, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij, hki, hkj] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (8717 jobs).
+Exporting #[Nat, String, String.mk, Char, Char.ofNat, List, Quot, Quot.mk, Quot.lift, Quot.ind, PermutohedronCover.meridian_root_path_lifting_is_transposition, PermutohedronCover.large_circle_root_path_lifting_is_nCycle, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList] from PermutohedronSolution
+uncaught exception: Challenge and solution theorem statement do not match: 'PermutohedronCover.meridian_root_path_lifting_is_transposition'

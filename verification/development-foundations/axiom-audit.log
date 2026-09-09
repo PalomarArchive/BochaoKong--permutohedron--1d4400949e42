@@ -1,0 +1,35 @@
+⚠ [8658/8661] Replayed PermutohedronCover.CoveringNumbers
+warning: PermutohedronCover/CoveringNumbers.lean:45:4: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:62:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:85:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:100:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [pairHyperplane, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij, hki, hkj] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (8661 jobs).
+Command: lake env lean /tmp/permutohedron-axioms-daidjzhc/Audit.lean
+'PermutohedronCover.coordinate_vertex_cover_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.even_standard_vertex_cover_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.fiberPolynomial_at_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: PermutohedronCover.coordinate_vertex_cover_exists: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.even_standard_vertex_cover_exists: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.fiberPolynomial_at_product: ['Classical.choice', 'Quot.sound', 'propext']

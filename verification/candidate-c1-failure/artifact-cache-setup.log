@@ -1,0 +1,10 @@
+Mounted immutable Cli artifacts; writes use /tmp/permutohedron-c1-7ca7f7a/artifact-overlays/Cli-upper
+Mounted immutable LeanSearchClient artifacts; writes use /tmp/permutohedron-c1-7ca7f7a/artifact-overlays/LeanSearchClient-upper
+Mounted immutable Qq artifacts; writes use /tmp/permutohedron-c1-7ca7f7a/artifact-overlays/Qq-upper
+Mounted immutable aesop artifacts; writes use /tmp/permutohedron-c1-7ca7f7a/artifact-overlays/aesop-upper
+Mounted immutable batteries artifacts; writes use /tmp/permutohedron-c1-7ca7f7a/artifact-overlays/batteries-upper
+Mounted immutable importGraph artifacts; writes use /tmp/permutohedron-c1-7ca7f7a/artifact-overlays/importGraph-upper
+Mounted immutable mathlib artifacts; writes use /tmp/permutohedron-c1-7ca7f7a/artifact-overlays/mathlib-upper
+Mounted immutable plausible artifacts; writes use /tmp/permutohedron-c1-7ca7f7a/artifact-overlays/plausible-upper
+Mounted immutable proofwidgets artifacts; writes use /tmp/permutohedron-c1-7ca7f7a/artifact-overlays/proofwidgets-upper
+PASS: all source clones remain independent; only pinned Mathlib build artifacts use COW caches

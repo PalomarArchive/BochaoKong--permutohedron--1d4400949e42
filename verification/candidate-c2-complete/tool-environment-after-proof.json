@@ -1,0 +1,45 @@
+{
+  "platform": "Linux-6.8.0-138-generic-aarch64-with-glibc2.39",
+  "machine": "aarch64",
+  "project_lean": "Lean (version 4.32.0, aarch64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "python": "3.12.3",
+  "sources": {
+    "comparator": {
+      "revision": "68a064109f01c08f47c8edc9f51d6a2bbffaa188",
+      "origin": "https://github.com/leanprover/comparator.git",
+      "tracked_changes": "",
+      "lean_toolchain": "leanprover/lean4:v4.33.0-rc1"
+    },
+    "lean4export": {
+      "revision": "4e7915201d3f9f04470d9eae002fa695f7cdc589",
+      "origin": "https://github.com/leanprover/lean4export.git",
+      "tracked_changes": "",
+      "lean_toolchain": "leanprover/lean4:v4.32.0"
+    },
+    "nanoda": {
+      "revision": "68d5ca9db226849b41a6fff59d796ff19d0a8840",
+      "origin": "https://github.com/robsimmons/nanoda_lib.git",
+      "tracked_changes": ""
+    }
+  },
+  "binaries": {
+    "comparator": {
+      "sha256": "164bf18f17223898c6fded27c49e64a0543becdd28fa72f9459f6c4b486b987d",
+      "path": "/tmp/permutohedron-verification-tools/comparator/.lake/build/bin/comparator"
+    },
+    "lean4export": {
+      "sha256": "07f027214782863413437993b0d195a12ad903be104c27aac561a4bf42d2b5ed",
+      "path": "/tmp/permutohedron-verification-tools/lean4export/.lake/build/bin/lean4export"
+    },
+    "nanoda": {
+      "sha256": "00f485782d9171e017a39cc10a405d4950e488971d21d32981b07bacf0e622fb",
+      "path": "/tmp/permutohedron-verification-tools/nanoda/target/release/nanoda_bin"
+    },
+    "landrun": {
+      "sha256": "ee26efd2f1fbb8e9a4844ddd4ab5de27b01196e9962434d6bd078c1725547cd5",
+      "path": "/tmp/permutohedron-verification-tools/bin/landrun"
+    }
+  },
+  "protection": "pinned Linux Landrun wrapper and systemd RestrictAddressFamilies=~AF_UNIX",
+  "landrun_wrapper_sha256": "1df02453c876edf109ffbdf1b3025ecabe31fef226356f06510966504c7dafd7"
+}

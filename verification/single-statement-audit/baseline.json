@@ -1,0 +1,61 @@
+{
+  "baseline_commit": "141d1262bbe417f2701285aaa772e9196a08a478",
+  "unified_sha256": "ceb37083880b1fb8f5c9aaae6a6535db7881d3a39ea85436994944e5385622b4",
+  "config_sha256": "946361e97608750983bb2947059981aa3db51f23879d061c42ffa91857bb79e4",
+  "lean_toolchain": "leanprover/lean4:v4.32.0",
+  "mathlib_revision": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "wpt_revision": "b4a7273fe5c9752753c52e10494097569089642d",
+  "archive_files": [
+    {
+      "archive_file": "PermutohedronChallenge.lean",
+      "baseline_file": "PermutohedronChallenge.lean",
+      "sha256": "ce77896efb1b112ca8128326072176ad5a70278de01d979b11fe107774ca7760"
+    },
+    {
+      "archive_file": "ChallengeMonodromy.lean",
+      "baseline_file": "ChallengeMonodromy.lean",
+      "sha256": "d7c3dae7ebad212485a743b47cf122eedecc866b776052d6531bcb320774df32"
+    },
+    {
+      "archive_file": "ChallengeConsequences.lean",
+      "baseline_file": "ChallengeConsequences.lean",
+      "sha256": "c829ca01172ff7230346392351d1785aca6b750d96a7cd367935a8d4c244594e"
+    },
+    {
+      "archive_file": "comparator.json.snapshot",
+      "baseline_file": "comparator.json",
+      "sha256": "91617dc26c4b41d874b0c40602627984c2642c2acc91abbb42752b79a944022f"
+    },
+    {
+      "archive_file": "comparator-monodromy.json.snapshot",
+      "baseline_file": "comparator-monodromy.json",
+      "sha256": "a5feb76acb5ea2a2f752ba1b02083f60605ca28e8b405c0281874d80bdc46c7a"
+    },
+    {
+      "archive_file": "comparator-consequences.json.snapshot",
+      "baseline_file": "comparator-consequences.json",
+      "sha256": "797a4988fd77a0da180d04c09720c0c6ef0299381d128f2ea463d732382e9f33"
+    },
+    {
+      "archive_file": "challenge.sha256",
+      "baseline_file": "verification/challenge.sha256",
+      "sha256": "4019c023a08f1d080518870a26f33ef413c2bbe7a885e4f99b5395de2c3365ae"
+    },
+    {
+      "archive_file": "challenge-monodromy.sha256",
+      "baseline_file": "verification/challenge-monodromy.sha256",
+      "sha256": "1fbe39144d93d1c770c6e093a41a66fdbd550a171cde09f9dc9c6a348c7ae571"
+    },
+    {
+      "archive_file": "challenge-consequences.sha256",
+      "baseline_file": "verification/challenge-consequences.sha256",
+      "sha256": "48722f53319a378ec36486015f48e83a3b4716a8ccc068a083b462f2da6525d1"
+    },
+    {
+      "archive_file": "STATEMENT_AUDIT.md",
+      "baseline_file": "STATEMENT_AUDIT.md",
+      "sha256": "f83fad3c94e4dd3c44ea8e752e442e8e6173884ab22e5fa3b59e31cd55605d49"
+    }
+  ],
+  "provenance": "Archive byte identity independently checked against git show at the exact baseline commit before this record was written; the reproduction script checks these recorded hashes."
+}

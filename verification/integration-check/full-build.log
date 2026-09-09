@@ -1,0 +1,50 @@
+⚠ [8700/8724] Replayed PermutohedronCover.CoveringNumbers
+warning: PermutohedronCover/CoveringNumbers.lean:45:4: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:62:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:85:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:100:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [pairHyperplane, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij, hki, hkj] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8717/8724] Replayed ChallengeMonodromy
+warning: ChallengeMonodromy.lean:43:8: declaration uses `sorry`
+warning: ChallengeMonodromy.lean:53:8: declaration uses `sorry`
+⚠ [8719/8724] Replayed ChallengeConsequences
+warning: ChallengeConsequences.lean:48:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:60:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:66:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:71:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:77:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:84:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:90:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:95:8: declaration uses `sorry`
+✔ [8721/8724] Built PermutohedronSolution (8.5s)
+⚠ [8723/8724] Built PermutohedronChallenge (8.8s)
+warning: PermutohedronChallenge.lean:63:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:69:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:75:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:81:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:88:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:94:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:100:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:105:8: declaration uses `sorry`
+Build completed successfully (8724 jobs).

@@ -1,0 +1,13 @@
+Wed Sep  9 07:03:30 UTC 2026
+Linux lima-wpt-verify 6.8.0-138-generic #138-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 31 22:20:42 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+leanprover/lean4:v4.33.0-rc1
+leanprover/lean4:v4.32.0
+landrun version 0.1.18
+go version go1.22.2 linux/arm64
+rustc 1.98.0 (88d9e12ae 2026-08-18)
+cargo 1.98.0 (797e8a9bc 2026-08-05)
+ee26efd2f1fbb8e9a4844ddd4ab5de27b01196e9962434d6bd078c1725547cd5  /tmp/permutohedron-verification-tools/bin/landrun
+164bf18f17223898c6fded27c49e64a0543becdd28fa72f9459f6c4b486b987d  /tmp/permutohedron-verification-tools/comparator/.lake/build/bin/comparator
+07f027214782863413437993b0d195a12ad903be104c27aac561a4bf42d2b5ed  /tmp/permutohedron-verification-tools/lean4export/.lake/build/bin/lean4export
+00f485782d9171e017a39cc10a405d4950e488971d21d32981b07bacf0e622fb  /tmp/permutohedron-verification-tools/nanoda/target/release/nanoda_bin
+2.0M	/tmp/permutohedron-foundations-20260909T065858Z/cache-upper

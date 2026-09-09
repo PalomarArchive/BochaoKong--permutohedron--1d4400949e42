@@ -1,0 +1,277 @@
+{
+  "passed": true,
+  "source_mode": "file",
+  "project_page_count": 45,
+  "pages": [
+    {
+      "module": "PermutohedronCover.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover.html",
+      "bytes": 2629,
+      "sha256": "32d50e3a7b81f078ec381be93f1826b38cad929f73fcf13b494cdfcd89065b53"
+    },
+    {
+      "module": "PermutohedronCover/AnalyticNorm.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/AnalyticNorm.html",
+      "bytes": 71855,
+      "sha256": "1749230858e95ff7dfb41156245b70c8ad830bdce9d76f9742ea7bbc6c052e66"
+    },
+    {
+      "module": "PermutohedronCover/Basic.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/Basic.html",
+      "bytes": 28355,
+      "sha256": "871e42a7ee5be86d786da87f84951de35e3137004b489a27d59c95416a4e5956"
+    },
+    {
+      "module": "PermutohedronCover/BranchSeparators.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/BranchSeparators.html",
+      "bytes": 62650,
+      "sha256": "bcafc3e3189b18b8ade197dbed4e0669f5e660098c6d868e7f1590dedb61ff82"
+    },
+    {
+      "module": "PermutohedronCover/Consequences.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/Consequences.html",
+      "bytes": 12425,
+      "sha256": "9c7171f8f8507f06df72ad7ca7ff0dc85b687a002bc9ca799bba1edbb1487ff1"
+    },
+    {
+      "module": "PermutohedronCover/ConvexVertices.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/ConvexVertices.html",
+      "bytes": 4470,
+      "sha256": "a3b5a3c9c28c8760c6367fcaa570becf99bab64fc792d9901d6e57e69a931808"
+    },
+    {
+      "module": "PermutohedronCover/CoveringNumbers.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/CoveringNumbers.html",
+      "bytes": 35762,
+      "sha256": "9dc6d162b50b2fef9fcd56de82ed2709ee919505f50179561b2e6de7fb2c8956"
+    },
+    {
+      "module": "PermutohedronCover/CriticalValues.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/CriticalValues.html",
+      "bytes": 61220,
+      "sha256": "c3d9846544374d8714b97f538e6a8d290bafa043f84c2dbbcd1b6a2f26420b13"
+    },
+    {
+      "module": "PermutohedronCover/CurveConnectedness.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/CurveConnectedness.html",
+      "bytes": 24547,
+      "sha256": "5ce1d950f8cc2f7bcf233e51e6ef2f785b485b28b3a9331e54988f9d7f5f7682"
+    },
+    {
+      "module": "PermutohedronCover/CurveGeometry.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/CurveGeometry.html",
+      "bytes": 106314,
+      "sha256": "5196bd362ce5d6c2ac2714b01516fca1f89a5c9eb9133060523ccfb6fd1e14ad"
+    },
+    {
+      "module": "PermutohedronCover/DimensionOne.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/DimensionOne.html",
+      "bytes": 9249,
+      "sha256": "e3416ba28ddb91b4044f463e9086808aee1721dea2c2bea130ed9a9c7f322400"
+    },
+    {
+      "module": "PermutohedronCover/EuclideanLocalMonodromy.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/EuclideanLocalMonodromy.html",
+      "bytes": 12172,
+      "sha256": "0cf276252ff73f16ed99cfe5031c37e463b484d4204ab6ed8c2e5621b51aa531"
+    },
+    {
+      "module": "PermutohedronCover/EuclideanRamification.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/EuclideanRamification.html",
+      "bytes": 17399,
+      "sha256": "6cbcef090e4fe93c0b06cbd0e9f062fbb9de9ef4cf482e0b48775f90800564a0"
+    },
+    {
+      "module": "PermutohedronCover/EvenReduction.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/EvenReduction.html",
+      "bytes": 49646,
+      "sha256": "1e8f183b3554cff85be7e6d630735a7eb6b6617ff7742d4fe6e6acaf3cf39589"
+    },
+    {
+      "module": "PermutohedronCover/FiniteMeridianSystem.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/FiniteMeridianSystem.html",
+      "bytes": 10663,
+      "sha256": "276ab0cd9e8b8ff44eefa3f413fd83bd545f7f2bc2fdd69aa74f2ab5397e6dcd"
+    },
+    {
+      "module": "PermutohedronCover/FourElement.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/FourElement.html",
+      "bytes": 9578,
+      "sha256": "408b1c4335de05bd84d4554115b9204bbb4d3ef535e913ba3fed1d8b564b841c"
+    },
+    {
+      "module": "PermutohedronCover/FullMonodromy.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/FullMonodromy.html",
+      "bytes": 20575,
+      "sha256": "c81adaeb534322a59620a3f88d77d8dff0488461f87a1d43a6344f1f8d2bd877"
+    },
+    {
+      "module": "PermutohedronCover/GenericCriticalValues.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/GenericCriticalValues.html",
+      "bytes": 93379,
+      "sha256": "155ae177d47f0206e5d246fa8dca0e4259f2554cd9b80d15d0a9174e4fd2e9e2"
+    },
+    {
+      "module": "PermutohedronCover/GenericDensity.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/GenericDensity.html",
+      "bytes": 13191,
+      "sha256": "13db747c9435d938b72e1f6052ef30075505d2ec7e63859fd4f80ebed77d2054"
+    },
+    {
+      "module": "PermutohedronCover/GenericWitness.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/GenericWitness.html",
+      "bytes": 50263,
+      "sha256": "e743e98cf1f50777f191df599f2f1fbe0ef438884359af614a0d387e8d7cf0ad"
+    },
+    {
+      "module": "PermutohedronCover/GeometricConsequences.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/GeometricConsequences.html",
+      "bytes": 15079,
+      "sha256": "b5a367ca6c5f43c1e92a5336c21715bcb4e5ff65d17f3f57ace6c4fd92dc84ef"
+    },
+    {
+      "module": "PermutohedronCover/HyperplaneBound.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/HyperplaneBound.html",
+      "bytes": 5732,
+      "sha256": "a1b3bf1fa5bf177b610daac2aaf969f53bcaf94dc211ad0b454f24b2a476e0e9"
+    },
+    {
+      "module": "PermutohedronCover/Hyperplanes.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/Hyperplanes.html",
+      "bytes": 40648,
+      "sha256": "a83cebaaed7366d6bf309c7376fcc04744a834f6c220ce3db5eba0890c3e3d76"
+    },
+    {
+      "module": "PermutohedronCover/InfinityMonodromy.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/InfinityMonodromy.html",
+      "bytes": 131229,
+      "sha256": "e258e0382de3c37d8b7701874e121f9209b8ec613dac22b96edef9876a92bc49"
+    },
+    {
+      "module": "PermutohedronCover/IntersectionBound.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/IntersectionBound.html",
+      "bytes": 29395,
+      "sha256": "843bd2be286718666cf8e6eff5ffa3a2e9a41d713139320abbf9157b42164944"
+    },
+    {
+      "module": "PermutohedronCover/LocalBranchLifting.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/LocalBranchLifting.html",
+      "bytes": 50527,
+      "sha256": "c58702900db5b80a22b998fb538a93fc4051159d0ff75ad14bd2ec04ad9bddd1"
+    },
+    {
+      "module": "PermutohedronCover/LocalMonodromy.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/LocalMonodromy.html",
+      "bytes": 90894,
+      "sha256": "1212a2c65473074f525c294f82db3b6d9bfc5a28596dd4db4119a5e98e90b13b"
+    },
+    {
+      "module": "PermutohedronCover/Main.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/Main.html",
+      "bytes": 15974,
+      "sha256": "d28546c8c451585a36e97cd42707295e087c9bb59396d67db84ce231c7ebd9f0"
+    },
+    {
+      "module": "PermutohedronCover/MeridianRadii.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/MeridianRadii.html",
+      "bytes": 18745,
+      "sha256": "a8ed6ca16f8bb6d4c7ee06f338a2ab7e7ca03a55eec6a06ac1faaa3f61704bc8"
+    },
+    {
+      "module": "PermutohedronCover/Meridians.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/Meridians.html",
+      "bytes": 56159,
+      "sha256": "54427e94fe8fd608541aa89d31af3138c63fed03e9fcbc44a59263dccab66aa7"
+    },
+    {
+      "module": "PermutohedronCover/MonodromyBasepoint.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/MonodromyBasepoint.html",
+      "bytes": 16331,
+      "sha256": "acca9477af81462e3536a0f1158fdf5423e7033acfea55492d16bbb70fbad4b3"
+    },
+    {
+      "module": "PermutohedronCover/MonodromyContracts.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/MonodromyContracts.html",
+      "bytes": 30066,
+      "sha256": "7f1b0c26fd7aca854b72e8a4f379b33ac91ffd2f7ba005467ec66a2c5538eae9"
+    },
+    {
+      "module": "PermutohedronCover/NormPolynomial.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/NormPolynomial.html",
+      "bytes": 73598,
+      "sha256": "1bc2b7014478e15c3496d4d5a76de7085b9948476d6de9e0186cd0c9fba5cc83"
+    },
+    {
+      "module": "PermutohedronCover/OddCriticalValues.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/OddCriticalValues.html",
+      "bytes": 76410,
+      "sha256": "c72e583fa5b7653fe493ef84e8cf44fd960fc45c2e47afd5ef6b450bddd4c02a"
+    },
+    {
+      "module": "PermutohedronCover/OrderedCoverTopology.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/OrderedCoverTopology.html",
+      "bytes": 78853,
+      "sha256": "13520bc273097ca869114d095a9e90f96bec197b31375145a966621068feb467"
+    },
+    {
+      "module": "PermutohedronCover/OrderedRootCover.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/OrderedRootCover.html",
+      "bytes": 107318,
+      "sha256": "8079ee052608c7dc8800f2c7658e29c821658962fb07d7c09e95e48143731cb4"
+    },
+    {
+      "module": "PermutohedronCover/PowerCycle.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/PowerCycle.html",
+      "bytes": 56157,
+      "sha256": "96f8cb428af8f4a04eab9bafb2fac3505ae5010162147027ae1a514da1086140"
+    },
+    {
+      "module": "PermutohedronCover/QuarticAlgebra.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/QuarticAlgebra.html",
+      "bytes": 15324,
+      "sha256": "53a4d62a919472237e2f79115ee035156ca99e50c61b520552ac33a5aee2ae1b"
+    },
+    {
+      "module": "PermutohedronCover/RealCriticalPoints.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/RealCriticalPoints.html",
+      "bytes": 76240,
+      "sha256": "31cf113beaf9a9e7bfa676b2ba164abdb8fa515846d7b052b6541d0e11aa94c8"
+    },
+    {
+      "module": "PermutohedronCover/RealPuncturedPlane.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/RealPuncturedPlane.html",
+      "bytes": 259169,
+      "sha256": "27f6e193451182732fe058e3150617daf2d95621dce16c1b59672e35d66cabd3"
+    },
+    {
+      "module": "PermutohedronCover/RootCover.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/RootCover.html",
+      "bytes": 145508,
+      "sha256": "dad744954e4beb4ad9128c2cf3a61510225f1f8942d0805b8c9f3c89a7671b3f"
+    },
+    {
+      "module": "PermutohedronCover/SymmetricMonodromy.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/SymmetricMonodromy.html",
+      "bytes": 48784,
+      "sha256": "9625c2438f6140d9c0bb3ad93f439e6c64e7ee3996208cffa5ad9b74d40afb67"
+    },
+    {
+      "module": "PermutohedronCover/SymmetricPolynomials.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/SymmetricPolynomials.html",
+      "bytes": 66470,
+      "sha256": "6afe402a3f1235939dd34fbcccbb6d09942341be8b2eb1ba77694e7218205f0c"
+    },
+    {
+      "module": "PermutohedronCover/Vertices.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/Vertices.html",
+      "bytes": 18363,
+      "sha256": "4d100bc035c1bb44b0161b2b4ec3c0ac208c76effe1131150a2d25792a615a05"
+    },
+    {
+      "module": "PermutohedronCover/WPTBridge.lean",
+      "page": "docbuild/.lake/build/doc/PermutohedronCover/WPTBridge.html",
+      "bytes": 52749,
+      "sha256": "5ab2aa82323ad1977444b41c386efabe3726df04eed8d7386d82b2843ee21514"
+    }
+  ]
+}

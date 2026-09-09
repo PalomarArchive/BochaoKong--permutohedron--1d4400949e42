@@ -1,0 +1,12 @@
+Challenge SHA256: ce77896efb1b112ca8128326072176ad5a70278de01d979b11fe107774ca7760
+Permitted package closure: Cli, LeanSearchClient, Qq, aesop, batteries, importGraph, mathlib, plausible, proofwidgets
+Command: /home/kbc.guest/.elan/toolchains/leanprover--lean4---v4.32.0/bin/lean --root=/tmp/permutohedron-challenge-isolation-wgcfbmb4 /tmp/permutohedron-challenge-isolation-wgcfbmb4/Challenge.lean -o /tmp/permutohedron-challenge-isolation-wgcfbmb4/Challenge.olean
+/tmp/permutohedron-challenge-isolation-wgcfbmb4/Challenge.lean:63:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-wgcfbmb4/Challenge.lean:69:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-wgcfbmb4/Challenge.lean:75:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-wgcfbmb4/Challenge.lean:81:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-wgcfbmb4/Challenge.lean:88:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-wgcfbmb4/Challenge.lean:94:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-wgcfbmb4/Challenge.lean:100:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-wgcfbmb4/Challenge.lean:105:8: warning: declaration uses `sorry`
+PASS: copied Challenge compiled without project/WPT paths on LEAN_PATH

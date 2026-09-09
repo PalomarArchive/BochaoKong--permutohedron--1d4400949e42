@@ -1,0 +1,455 @@
+                                                            COVERING THE PERMUTOHEDRON
+                                                               BY AFFINE HYPERPLANES
+arXiv:2305.06202v3 [math.CO] 31 May 2024
+
+
+
+
+                                           GYULA KÁROLYI HUN–REN Alfréd Rényi Institute of Mathematics, Reálta-
+                                           noda utca 13–15, H–1053 Budapest, Hungary and Department of Algebra and
+                                           Number Theory, Eötvös University, Pázmány P. sétány 1/C, Budapest, H–1117
+                                           Hungary
+                                           GÁBOR HEGEDÜS Institute of Applied Mathematics, John von Neumann Fac-
+                                           ulty of Informatics, Óbuda University, Bécsi út 96/B, Budapest, H–1032 Hungary
+
+
+
+
+                                           Abstract. An almost cover of a finite set in the affine space is a collection
+                                           of hyperplanes that together cover all points of the set except one. Using the
+                                           polynomial method, we determine the minimum size of an almost cover of the
+                                           vertex set of the permutohedron and address a few related questions.
+
+
+
+                                                                            1. Introduction
+
+                                           Consider those points in the n-dimensional space whose coordinates form a per-
+                                           mutation of the first n positive integers. The elements of this set Pn are the ver-
+                                           tices of a convex (n − 1)-dimensional polytope called the permutohedron (spelled
+                                           also as permutahedron) Πn−1 . For n = 3 it is a regular hexagon, for n = 4 a
+                                           truncated octahedron. This polytope has many fascinating properties and can be
+                                           used to illustrate various concepts in geometry, combinatorics and group theory.
+
+                                              Key words and phrases. Almost Cover, Alon–Füredi Theorem, Combinatorial Nullstellen-
+                                           satz, Permutohedron, Zonotope.
+                                                                                      1
+2                                                          GY. KÁROLYI, G. HEGEDÜS
+
+
+For example, it is a simple polytope which tiles the affine hyperplane it is living
+in. It is also a zonotope: a Minkowski sum of n2 line segments. It has 2n − 2
+                                                  
+
+facets, corresponding to the nonempty proper subsets of [n]. In general, the
+number of faces of fixed dimension relates to Stirling numbers of the 2nd kind.
+The symmetric group Sn acts on Πn−1 by permuting the coordinates and can be
+viewed as a subgroup of the group of its isometries. Using the natural labeling
+of the vertices by the elements of Sn one can identify its edge skeleton with the
+undirected Cayley graph of Sn defined by n − 1 transpositions. An alternative
+labeling of the vertices obtained by the anti-isomorphism π → π −1 reflects the
+construction of Πn−1 as the monotone path polytope of the n-cube, see [14].
+An almost cover of a finite set in the affine space is a collection of hyperplanes
+that together cover all points of the set except one. According to a classical
+result of Jamison [10], an almost cover of the n-dimensional affine space over
+the q-element finite field requires at least (q − 1)n hyperplanes. Equivalently, to
+pierce every affine hyperplane in Fnq one needs at least (q − 1)n + 1 points, see [6].
+See also [5] for further results in finite geometries. Another example is the Alon–
+Füredi theorem [3]: Every almost cover of the vertex set of an n-dimensional
+cube requires at least n hyperplanes. The key observation of the present note is
+the following analogue.
+Theorem 1. Every almost cover of the vertices of Πn−1 consists of at least n2
+                                                                               
+
+hyperplanes. This bound is sharp.
+In comparison, all vertices of Πn−1 are contained in just one hyperplane, and
+even when Πn−1 is embedded into Rn−1 , its vertices can be covered by n hyper-
+planes, see Section 3. Our proof of the above theorem relying on the polynomial
+method parallels that of the Alon–Füredi theorem. After recalling the Combi-
+natorial Nullstellensatz, it is given in Section 3. In Section 4 we prove a similar
+statement for prisms over permutohedra. In Section 5 we extract a version of
+the polynomial lemma that may be useful in the study of permutations. We
+conclude this paper by suggesting a common generalization of Theorem 1 and
+the Alon–Füredi theorem to zonotopes.
+
+
+                                2. Preliminaries
+
+The Combinatorial Nullstellensatz, formulated by Noga Alon in the late nineties,
+describes, in an efficient way, the structure of multivariate polynomials whose
+COVERING THE PERMUTOHEDRON BY HYPERPLANES                                                      3
+
+
+zero-set includes a Cartesian product over a field F. This characterization imme-
+diately implies the following non-vanishing criterion [1], based on which one can
+prove Theorem 1 via Theorem 9 derived in Section 5.
+
+Theorem 2. Let f = f (x1 , . . . , xn ) be a polynomial in F[x1 , . . . , xn ]. Suppose
+                          Qn                       Pn
+that there is a monomial i=1 xdi i such that i=1 di equals the degree of f and
+whose coefficient in f is nonzero. If S1 , . . . , Sn are subsets of F with |Si | > di ,
+then there are s1 ∈ S1 , . . . , sn ∈ Sn such that f (s1 , . . . , sn ) 6= 0.
+
+This result has innumerable variations with even more different proofs, see e.g.
+[13]. Apparently they all depend on two basic principles: reduction modulo a
+standard Gröbner basis and Lagrange interpolation. Particularly useful for us is
+the following variant.
+
+Theorem 3. Let S1 , . . . , Sn be subsets of F, |Si | = ki , and let f be a polynomial
+in F[x] = F[x1 , . . . , xn ] whose degree is at most ni=1 (ki − 1).
+                                                     P
+
+     (i) If f (s) = 0 for every s ∈ S1 ×· · ·×Sn , then the coefficient of the monomial
+         Qn       ki −1
+            i=1 xi      in f is zero.
+    (ii) If f (s) = 0 for all but one element s ∈ S1 × · · · × Sn , then the coefficient
+                             Qn
+         of the monomial i=1 xiki −1 in f is not zero.
+
+While the first statement is just the initial formulation of Theorem 2, the second
+one already points towards applications for almost covers. It is a very special
+case of Corollary 4.2 in [4] and can be derived directly from (i) rather easily. It
+also implies the following version of Theorem 5 in [3], which can be used for the
+most transparent direct proof of Theorem 1.
+
+Theorem 4. Let S1 , . . . , Sn be nonempty subsets of F, B = S1 × · · · × Sn . If
+a polynomial f ∈ F[x1 , . . . , xn ] vanishes at every point of B except one, then its
+                  Pn
+degree is at least i=1 (|Si | − 1).
+
+
+
+                         3. Covers of the permutohedron
+                                                                        Pn            n+1
+                                                                                        
+All points of Pn lie in the hyperplane H0 of equation f0 (x) =             i=1 xi −    2    = 0.
+However, if we view Πn−1 as an (n − 1)-dimensional polytope, the meaningful
+question is the following: How many affine hyperplanes different from H0 are
+needed to cover all points of Pn ? Surprisingly this appears to be a more elusive
+4                                                         GY. KÁROLYI, G. HEGEDÜS
+
+
+problem. It is clear that the hyperplanes of equation x1 = i, 1 ≤ i ≤ n cover
+Pn . Each of them contains exactly (n − 1)! points of Pn , and their intersections
+with Pn are pairwise disjoint. The same is true for the hyperplanes of equation
+xi = 1. If n ≥ 4 is even, then one can do even better: The hyperplanes of
+equation x1 + xj = n + 1, 2 ≤ j ≤ n cover Pn . Each of them contains exactly
+n(n − 2)! points of Pn , and their intersections with Pn are pairwise disjoint. We
+believe that these examples are extremal in the following sense.
+
+Conjecture 5. Suppose that the vertex set of Πn−1 is contained in the union of
+the hyperplanes H1 , . . . , Hm different from H0 . If n is odd, then m ≥ n. If n ≥ 4
+is even, then m ≥ n − 1.
+
+Consider a hyperplane H not parallel to H0 , it intersects H0 in a 1-codimensional
+affine subspace. To cover Pn by n or less such hyperplanes one needs to find such
+an H which intersects Pn in at least (n − 1)! points. H has an equation of the
+form f (x) = 0, where f is a linear polynomial, in this case we write H = H(f ).
+Then H(g) ∩ H0 = H(f ) ∩ H0 if and only if there exist α, β ∈ R, α 6= 0 such that
+g = αf + βf0 . Apart from such equivalence, it seems that H(f ) intersects Pn in
+more than (n−1)! points if and only if n is even and f = xi +xj −(n+1) for some
+i 6= j. |H(f )∩Pn | = (n−1)! occurs in each dimension for f = xi −xj −1, and also
+for f = xi +xj −n, f = xi +xj −(n+1), f = xi +xj −(n+2) when n is odd. From
+these examples one can construct various economical hyperplane covers of Pn . For
+example, the hyperplanes of equation xn = 1, xn − xi = 1, 1 ≤ i ≤ n − 1 cover Pn
+for every n, whereas the hyperplanes of equation x1 = (n + 1)/2, x1 + xj = n + 1,
+2 ≤ j ≤ n cover Pn when n is odd. We believe that the following is true.
+
+Conjecture 6. If n is odd, then every hyperplane different from H0 contains at
+most (n − 1)! points of Pn .
+
+If true, this would imply Conjecture 5 as follows. The statement follows imme-
+diately if n is odd. Suppose that n ≥ 4 is even and the hyperplanes H1 , . . . , Hm
+cover Pn . We may assume that m ≤ n − 1. Consider the hyperplanes H(xj − n)
+for 1 ≤ j ≤ n. They intersect Πn−1 in pairwise disjoint respective facets Fj , con-
+gruent to Πn−2 apiece, of which no two can be contained in the same hyperplane
+Hi . By the pigeonhole principle there is a facet Fj , which is not fully contained
+in any Hi , 1 ≤ i ≤ m. Within the (n − 1)-dimensional ambient space H0 , con-
+sider the k ≤ m hyperplanes Hi ∩ H0 which intersect the affine hull of Fj . They
+COVERING THE PERMUTOHEDRON BY HYPERPLANES                                            5
+
+
+cover all the vertices of Fj and are different from its affine hull H(xj − 1) ∩ H0 .
+Applying a suitable isometry, it follows from Conjecture 6 that each of them con-
+tains at most (n − 2)! vertices of Fj . Accordingly, k(n − 2)! ≥ (n − 1)!, yielding
+m ≥ k ≥ n − 1.
+
+Turning to almost covers of the vertex set of Πn−1 , note that unlike to the case
+of exact covers it does not matter which ambient space we consider. Throughout
+this paper it will be convenient to use the notation
+                                       Y
+                             V (x) =         (xj − xi )
+                                        1≤i<j≤n
+
+for the Vandermonde polynomial in the variable x = (x1 , . . . , xn ).
+
+Proof of Theorem 1. A key observation, due to Alon [2], which leads to a by
+now standard application of the Combinatorial Nullstellensatz is that the per-
+mutations of an n-element set A can be identified with the set obtained from An
+by removing the zeroes of the Vandermonde polynomial V (x). Geometrically,
+Pn is obtained from {1, 2, . . . , n}n by removing the points covered by the n2
+                                                                               
+
+hyperplanes of equation xi = xj .
+  Suppose that a collection of hyperplanes defined by the linear equations f1 (x) =
+0, . . . , fm (x) = 0 constitute an almost cover of Pn where the uncovered vertex is
+v. Then the polynomial
+                                       m
+                                       Y
+                       f (x) = V (x)         fi (x) ∈ R[x1 , . . . , xn ]
+                                       i=1
+
+of degree n2 + m attains the value 0 at every point of the Cartesian product
+                 
+
+{1, 2, . . . , n}n except v. According to Theorem 4,
+                            
+                             n
+                                + m ≥ n(|A| − 1) = n(n − 1),
+                             2
+hence m ≥ n2 . To see that this bound cannot be improved, notice that the
+                    
+
+hyperplanes xi = j (i < j) cover every vertex but (1, 2, . . . , n). Since Sn acts
+transitively on Pn , there is a similar construction for each further vertex of Πn−1 .
+                                                                                    
+                       Q
+Remarks. Replacing fi by an arbitrary polynomial of degree m in the above
+proof one obtains the following more general theorem: If an algebraic surface
+covers all vertices of Πn−1 except one, then its degree is at least n2 . The proof
+                                                                      
+6                                                                      GY. KÁROLYI, G. HEGEDÜS
+
+
+also works verbatim for sets of the form
+
+                    X(α1 , . . . , αn ) = {(απ(1) , . . . , απ(n) ) | π ∈ Sn },
+
+where α1 , . . . , αn are different elements of an arbitrary field F.
+
+Corollary 7. Let v, u1 , . . . , uk ∈ Xn = X(α1 , . . . , αn ) such that v is not con-
+tained in the affine hull of {u1 , . . . , uk }. Suppose that the affine hyperplanes
+H1 , . . . , Hm satisfy
+
+         Xn \ {u1 , . . . , uk } ⊆ H1 ∪ · · · ∪ Hm ,          v 6∈ H1 ∪ · · · ∪ Hm .
+
+Then m ≥ n2 − 1.
+           
+
+
+Proof. Choose an affine hyperplane H which contains the affine hull of {u1 , . . . , uk }
+but does not contain v. Then H, H1 , . . . , Hm constitute an almost cover of Xn ,
+hence m + 1 ≥ n2 .
+                 
+                                                                               
+
+                            4. Prisms over permutohedra
+
+Consider an n-dimensional prism whose bases are congruent to the permutohe-
+dron Πn−1 . Pick any vertex v. Covering the vertices of the base which does not
+contain v by one hyperplane and applying the construction given in the proof
+of Theorem 1 to the other base one obtains an almost cover of the vertex set
+by n2 + 1 hyperplanes. Here we prove that this is best possible. Because of
+      
+
+affine invariance it is enough to prove it for the prism whose bases are Πn−1
+and −Πn−1 = Πn−1 − (n + 1)(e1 + · · · + en ), where e1 , . . . , en is the standard
+orthonormal basis for Rn .
+                                                                                         n
+                                                                                          
+Theorem 8. Every almost cover of Pn ∪ (−Pn ) consists of at least                        2    +1
+hyperplanes.
+                     n
+                      
+Proof. Let m =       2    and suppose that the hyperplanes Hi , 1 ≤ i ≤ m cover every
+point of Pn ∪ (−Pn ) except v. By symmetry, we may assume that v ∈ −Pn . The
+hyperplane Hi is defined by an equation fi (x) = ai where fi is a linear form.
+                                              Q
+Consider the Vandermonde polynomial V (x) = i<j (xj − xi ). The polynomial
+                                               m
+                                               Y
+                               f (x) = V (x)         (fi (x) − ai ))
+                                               i=1
+
+of degree n(n− 1) vanishes at every point of the Cartesian product {1, 2, . . . , n}n .
+                                                   Qn
+By Theorem 3 (i), the coefficient of the monomial i=1 xin−1 in f must be zero.
+COVERING THE PERMUTOHEDRON BY HYPERPLANES                                             7
+
+
+  On the other hand, the polynomial f attains the value 0 at every point of the
+Cartesian product {−1, −2, . . . , −n}n except v. That is, the polynomial
+                                     m                         m
+    g(x) = f (−x) = (−1)( 2 ) V (x) (−fi (x) − ai )) = V (x) (fi (x) + ai ))
+                         n          Y                         Y
+
+                                        i=1                         i=1
+of degree n(n − 1) vanishes at every point of the Cartesian product {1, 2, . . . , n}n
+except −v. By Theorem 3 (ii), the coefficient of the monomial ni=1 xin−1 in g
+                                                                 Q
+
+must be nonzero. Since the degree n(n − 1) parts of the polynomials f and g are
+identical, we arrive at a contradiction.                                     
+
+For a far reaching generalization of this result we refer to [12].
+
+                       5. Permutations via polynomials
+
+Besides Theorem 1 and Snevily’s problem treated in [2, 8], there are several
+combinatorial problems regarding permutations that may be treated with the
+polynomial method, see e.g. [9, 11]. Although it is not needed for the present
+work, it still may be useful to formulate the following variant of Theorem 2 for
+permutations, which can be extracted from the proofs in [2, 8].
+
+Theorem 9. Let α1 , . . . , αn be n different elements of a field F. Let f ∈ F[x]
+be a polynomial of degree n2 . For each permutation π ∈ Sn , denote by cπ the
+                              
+                             Qn     π(i)−1
+coefficient of the monomial i=1 xi         in f . If
+                                 X
+                                     sgn(π)cπ 6= 0,
+                                   π∈Sn
+
+then there exists a point s ∈ X(α1 , . . . , αn ) such that f (s) 6= 0.
+
+Proof. Put Si = {α1 , . . . , αn } and consider the polynomial g(x) = V (x)f (x),
+then deg g = n(n − 1). Using the determinant expression
+                                                      n
+                                                         π(i)−1
+                                          X          Y
+              V (x) = Det(xj−1
+                            i  )1≤i,j≤n =     sgn(π)    xi
+                                                π∈Sn          i=1
+                                                               Qn
+it is easy to compute the coefficient c of the monomial i=1 xin−1 in g. For each
+π ∈ Sn denote by π ′ the permutation satisfying π ′ (i) = n + 1 − π(i) for every i,
+then (π ′ )′ = π and sgn(π ′ ) = (−1)( 2 ) sgn(π). Thus,
+                                      n
+
+
+
+
+                                   sgn(π ′ )c(π′ )′ = (−1)( 2 )
+             X                  X                          n    X
+       c=        sgn(π)cπ′ =                                      sgn(π)cπ 6= 0.
+           π∈Sn               π ′ ∈Sn                          π∈Sn
+
+Since g(x) = 0 for x ∈ (S1 × · · · × Sn ) \ X(α1 , . . . , αn ), the result follows from
+Thm 2.                                                                                
+8                                                                       GY. KÁROLYI, G. HEGEDÜS
+
+
+As a quick application we derive Lemma 4 in [8]. For an n× n matrix M = (mij ),
+                                   P
+the permanent of M is PerM =         π∈Sn m1π(1) m2π(2) . . . mnπ(n) . Here M =
+M (a1 , . . . , an ) will denote the Vandermonde matrix with entries mij = aj−1
+                                                                            i   .
+
+Corollary 10. Let a1 , a2 , . . . , an ∈ F such that PerM (a1 , . . . , an ) 6= 0. Then, for
+any subset B ⊂ F of cardinality n there is a numbering b1 , . . . , bn of the elements
+of B such that the products a1 b1 , . . . , an bn are pairwise different.
+                                                 Q
+Proof. Take f (x) = V (a1 x1 , . . . , an xn ) = 1≤i<j≤n (aj xj − ai xi ), then
+                                     X               n
+                                                     Y
+                           f (x) =          sgn(π)         (ai xi )π(i)−1 .
+                                     π∈Sn            i=1
+                      Qn    π(i)−1
+Thus, cπ = sgn(π)      i=1 ai      and
+                                              n
+                                                 π(i)−1
+        X                   X                 Y
+              sgn(π)cπ =          (sgn(π))2     ai      = PerM (a1 , . . . , an ) 6= 0.
+       π∈Sn                π∈Sn               i=1
+
+The claim follows applying Theorem 9 with {α1 , . . . , αn } = B.                              
+
+                              6. Concluding remarks
+
+For a finite set of points X in an affine space and v ∈ X define ac(X, v) as the
+minimum number of hyperplanes whose union contains X \ {v} but does not
+contain v and let
+                                   ac(X) = min ac(X, v).
+                                              v∈X
+If X is the vertex set of a convex polytope, we simply write ac(P ). Thus,
+ac(Cn ) = n, and ac(Πn−1 ) = n2 . For n-element sets X ⊂ Rd , ac(X) attains
+                               
+
+every integer between 1 and ⌈(n − 1)/d⌉, even when X is restricted to sets in
+convex position. Thus one may expect a meaningful estimate on ac(X) only
+if X satisfies some appropriate geometric, combinatorial or algebraic condition.
+Inspired by Theorem 1 we found that being the vertex set of a zonotope may be
+a reasonable indicator.
+A zonotope is a convex polytope that can be represented as the Minkowski sum
+of a finite number of line segments. A collection of line segments is called non-
+degenerate if no two of the segments are parallel to each other. Each zonotope
+Z can be written as the Minkowski sum of a nondegenerate collection of line
+segments. Such a representation is unique up to translations of the segments by
+vectors which add up to 0. The number of the summands, denoted by rk(Z), we
+call the rank of Z.
+COVERING THE PERMUTOHEDRON BY HYPERPLANES                                        9
+
+
+Each zonotope of rank n can be obtained as an orthogonal projection of an affine
+image of the n-dimensional unit cube Cn , see [14]. If the dimension of a zonotope
+is 1, then it is a line segment. The 2-dimensional zonotopes of rank n are exactly
+the centrally symmetric convex 2n-gons, and every almost cover of such a polygon
+with lines requires at least n lines. These are the cases when most vertices of Cn
+are lost along the projection. In the other extreme, when the projection is the
+identical transformation, ac(Z) = rk(Z) follows from the Alon–Füredi theorem,
+and Theorem 1 asserts the same for Z = Πn−1 . The construction in Section 4
+also exhibits this property.
+
+Conjecture 11. Every almost cover of the vertices of a zonotope Z consists of
+at least rk(Z) hyperplanes.
+
+Further examples supporting this conjecture can be found in [12], where we also
+investigate the extent to which our method can be applied to Coxeter permuta-
+hedra. If true, this bound would be best possible in the following sense. Suppose
+that the full dimensional zonotope Z is the Minkowski sum of the line segments
+[0, vi ], 1 ≤ i ≤ n. Denoting by H the affine hull of the points vi and assuming
+0 6∈ H, the hyperplanes H, 2H, . . . , nH cover each vertex of Z except 0. Since
+an arbitrary scaling of the generating vectors of a zonotope preserves the face
+lattice of the zonotope, each zonotope is combinatorially equivalent to a zonotope
+Z which has an almost cover with rk(Z) hyperplanes.
+Note added. During the refereeing process Conjecture 11 was refuted by Gábor
+Damásdi [7].
+
+
+                                  References
+[1] N. Alon, Combinatorial Nullstellensatz, Combinatorics, Probability and
+    Computing 8 (1999) 7–29.
+[2] N. Alon, Additive Latin transversals, Israel Journal of Mathematics 117
+    (2000) 125–130.
+[3] N. Alon and Z. Füredi, Covering the cube by affine hyperplanes, European
+    Journal of Combinatorics 14 (1993) 79–83.
+[4] S. Ball and O. Serra, Punctured combinatorial Nullstellensätze, Combi-
+    natorica 29 (2009) 511–522.
+[5] A. Blokhuis, A.E. Brouwer, and T. Szőnyi, Covering all points except
+    one, Journal of Algebraic Combinatorics 32 (2010) 59–66.
+[6] A.E. Brouwer and A. Schrijver, The blocking number of an affine space,
+    Journal of Combinatorial Theory, Series A 24 (1978) 251–253.
+10                                                           GY. KÁROLYI, G. HEGEDÜS
+
+
+ [7] G. Damásdi, personal communication, 2024.
+ [8] S. Dasgupta, Gy. Károlyi, O. Serra, and B. Szegedy, Transversals
+     of additive Latin squares, Israel Journal of Mathematics 126 (2001) 17–28.
+ [9] A. Gács, T. Héger, Z.L. Nagy, and D. Pálvölgyi, Permutations, hy-
+     perplanes and polynomials over finite fields, Finite Fields and their Applica-
+     tions 16 (2010) 301–314.
+[10] R.E. Jamison, Covering finite fields with cosets of subspaces, Journal of
+     Combinatorial Theory, Series A 22 (1977) 253–266.
+[11] R.N. Karasev and F.V. Petrov, Partitions of nonzero elements of a
+     finite field into pairs, Israel Journal of Mathematics 192 (2012) 143–156.
+[12] Gy. Károlyi, A covering problem for zonotopes and Coxeter permutahedra,
+     extended abstract. In: Proceedings of Discrete Mathematics Days 2024 (D.
+     Orden, ed.), Editorial Universidad de Alcalá, to appear.
+[13] G. Rote, The generalized combinatorial Lason-Alon-Zippel-Schwartz Null-
+     stellensatz lemma, manuscript, 2023. See arXiv:2305.10900.
+[14] G.M. Ziegler, Lectures on Polytopes, Graduate Texts in Mathematics 153,
+     Springer, 1995.
+
+     Email address:   karolyi.gyula@renyi.hu ‘‘Gyula Károlyi’’
+     Email address:   hegedus.gabor@uni-obuda.hu ‘‘Gábor Hegedüs’’
+

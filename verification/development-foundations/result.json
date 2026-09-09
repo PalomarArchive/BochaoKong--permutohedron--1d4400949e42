@@ -1,0 +1,54 @@
+{
+  "status": "PASS_FOR_THREE_FOUNDATION_THEOREMS_ONLY",
+  "run_started_utc": "2026-09-09T06:58:58Z",
+  "source_commit": null,
+  "source_snapshot": "snapshot-hashes.json",
+  "source_tar_sha256": "a7015d0a5a7727c257379d3fc5a54481f9b1145ab63d4f2f6e7503ecf6ad76c3",
+  "challenge_sha256": "ce77896efb1b112ca8128326072176ad5a70278de01d979b11fe107774ca7760",
+  "config": "verification/foundations.json",
+  "declarations": {
+    "PermutohedronCover.coordinate_vertex_cover_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.even_standard_vertex_cover_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.fiberPolynomial_at_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "comparator_exit_code": 0,
+  "independent_nanoda_replay": "accepted",
+  "lean_replay": "accepted",
+  "protected_execution": "Linux Landrun, exact pinned template wrapper, outer systemd RestrictAddressFamilies=~AF_UNIX",
+  "linux_snapshot": "/tmp/permutohedron-foundations-20260909T065858Z/source",
+  "dependency_cache": "private OverlayFS copy-on-write; original Linux Mathlib package caches only lower layer; private upper/work; original sibling WPT not used",
+  "not_claimed": [
+    "five numbered source results",
+    "full comparator.json acceptance",
+    "all theorem module build",
+    "documentation build",
+    "clean committed checkout reproduction",
+    "Palomar submission readiness"
+  ],
+  "logs_sha256": {
+    "axiom-audit.log": "9ec710d2030278ef73ada1b90279fdc995769340b40c386ac33d4ebf473a0755",
+    "build-solution.log": "ce78f53fc2f9faffbf13066aff9d8537e402f558e9d43611e06613a5985602ee",
+    "challenge-isolation.log": "04e889d8a89dbd155f328cdf399d0ac7ed5622b02ad04d388fa45574bf0799c8",
+    "comparator-exit-code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "comparator-nanoda.log": "4b201874cb5b81b3bec790889292ddc9d23fe654ebeccd41ee532b05d035e64e",
+    "dependency-source-audit.json": "c03dab677b1eda1ea3929f6d38614e22c74a43c6129fed1f0ebd39ba30005cc1",
+    "snapshot-hashes.json": "58465aa97d235c4c3d927dda76ccefd4a0690d1b8b8418a41e1bba60e7fa381a",
+    "source-audit.json": "de7361a82196c03ef829e4e8aa6ea1e552d47145a56567ecc5be9644c7cc1751",
+    "tool-environment.log": "317ea5f824fc1e7c80ab1e12943f1cbe649e76c2b1b779ac7fdcfa4b318c6280"
+  },
+  "project_and_exporter_lean": "v4.32.0",
+  "comparator_lean": "v4.33.0-rc1",
+  "landrun_build_go": "go1.26.8 (automatic toolchain selection recorded in comparator-nanoda.log)"
+}

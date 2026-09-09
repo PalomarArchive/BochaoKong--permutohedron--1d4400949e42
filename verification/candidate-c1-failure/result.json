@@ -1,0 +1,119 @@
+{
+  "status": "FAILED_MONODROMY_STATEMENT_COMPARISON",
+  "source_commit": "7ca7f7a21da74b1f5ae9199cbff2441077ee4b27",
+  "full_run_exit_code": 1,
+  "raw_log_sha256": "75c645c99c1af3650cc256c259c364481a165c67a2d29ff5378941b82dff4533",
+  "raw_log_bytes": 40908,
+  "full_build_jobs": 8724,
+  "dependency_source_restore": "passed, all 10 pinned public Git sources fresh and clean",
+  "source_scan": {
+    "files": 49,
+    "unexpected_findings": 0,
+    "challenge_holes": 18
+  },
+  "axioms": {
+    "PermutohedronCover.generic_vertex_cover_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.four_element_three_cover_pair_sums": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.extremePoints_convexHull_vertexSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.coe_affineSpan_vertexSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.exists_affineHyperplane_of_isCoatom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.AffineHyperplane.exists_isCoatom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.dimension_one_intersectionCount_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.dimension_one_vertex_cover_impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.meridian_root_path_lifting_is_transposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.large_circle_root_path_lifting_is_nCycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.odd_hyperplane_vertex_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.odd_vertex_cover_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.even_vertex_cover_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.distinct_critical_values_hyperplane_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.distinct_critical_values_cover_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.coordinate_vertex_cover_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.even_standard_vertex_cover_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.fiberPolynomial_at_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "challenge_freezes": "all three passed",
+  "challenge_isolation": "all three passed with Mathlib/core package closure only",
+  "metadata_template_validator": "passed",
+  "metadata_schema_validator": "passed",
+  "configurations": {
+    "comparator-consequences.json": "Comparator, NanoDa and Lean replay passed, eight declarations",
+    "comparator-monodromy.json": "failed structural theorem type comparison at meridian_root_path_lifting_is_transposition, no replay reached",
+    "comparator.json": "not reached by full pipeline; separate protected C1 Comparator, NanoDa and Lean replay passed all eight declarations, process exit 0"
+  },
+  "documentation": "not reached by full pipeline",
+  "final_source_git_status": "clean",
+  "not_a_full_certificate": true,
+  "separate_main_replay_log_sha256": "b52be6d0af4415e08077797d8e51c525ee79b85cf6831468d65464ec9a3151f5"
+}

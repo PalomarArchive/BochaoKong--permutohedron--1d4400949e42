@@ -1,0 +1,70 @@
+{
+  "Dump.lean.template": {
+    "sha256": "56145160be0d50eb6ae941fabb694729e67b5551197e6adf86163ad230e41c1c",
+    "bytes": 2103
+  },
+  "README.md": {
+    "sha256": "c1c5aefaa5e863bda385710c0990e95e32cf588788e1a6c87d59b2908babac80",
+    "bytes": 4805
+  },
+  "baseline.json": {
+    "sha256": "8c3919e8b37fe21b087c7ddb25b43fa2741aecc3f5fae24079154b42550edfcf",
+    "bytes": 2661
+  },
+  "compare-statements.py": {
+    "sha256": "1e629593548ca4ea621785e711abbd77b852ad90ec342a405021ce67b9de8146",
+    "bytes": 11631
+  },
+  "legacy-consequences-compile.log": {
+    "sha256": "4693fc3713d87148364baf8835353a843a3dc381ba747cb8d8759b40098d2442",
+    "bytes": 1456
+  },
+  "legacy-consequences-declarations.json.gz": {
+    "sha256": "d42e7aed5a2667f77b9c285281bccc767e2044e03a8acd0ef90516866f1ff47c",
+    "bytes": 51312
+  },
+  "legacy-consequences-dump.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "legacy-main-compile.log": {
+    "sha256": "ac6e24787393e952b77b011f5700cb40cde05c58fb15411052832932c7135c54",
+    "bytes": 1402
+  },
+  "legacy-main-declarations.json.gz": {
+    "sha256": "c8c6647e149065fd23defdd8b6f6ce7829cbade17563eb72a84f882f0d3d9eea",
+    "bytes": 25369
+  },
+  "legacy-main-dump.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "legacy-monodromy-compile.log": {
+    "sha256": "d858ed0a0709530dec9df78b099365c97251d2ef8da558aa7f8a6b9c073b210a",
+    "bytes": 352
+  },
+  "legacy-monodromy-declarations.json.gz": {
+    "sha256": "2e9e3db72fbb009967f071020ca941feffcceb374543d2a666f67e18596306f2",
+    "bytes": 103943
+  },
+  "legacy-monodromy-dump.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "result.json": {
+    "sha256": "193b1fba96e8437976baa837bc41434e77768f33f71217e5b4c8cd4960b69c0c",
+    "bytes": 4585
+  },
+  "unified-compile.log": {
+    "sha256": "5221acbdb275f7db826b5694d31bbf22f0aa2d6b5bd41f62646aba143c174ad4",
+    "bytes": 3094
+  },
+  "unified-declarations.json.gz": {
+    "sha256": "aa3031a82a443fb29e058f695b5bcd63e5a4fb7fa4bedc8eb5c3632e14a3e722",
+    "bytes": 166094
+  },
+  "unified-dump.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  }
+}

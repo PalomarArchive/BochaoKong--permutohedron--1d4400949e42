@@ -1,0 +1,35 @@
+info: ClassicalComplexWPT: cloning https://github.com/BochaoKong/classical-complex-wpt.git
+info: ClassicalComplexWPT: checking out revision 'b4a7273fe5c9752753c52e10494097569089642d'
+✔ [8655/8661] Built PermutohedronCover.Basic (43s)
+✔ [8656/8661] Built PermutohedronCover.Vertices (3.6s)
+✔ [8657/8661] Built PermutohedronCover.SymmetricPolynomials (4.3s)
+✔ [8658/8661] Built PermutohedronCover.Hyperplanes (3.3s)
+⚠ [8659/8661] Built PermutohedronCover.CoveringNumbers (4.8s)
+warning: PermutohedronCover/CoveringNumbers.lean:45:4: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:62:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:85:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:100:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [pairHyperplane, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij, hki, hkj] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8660/8661] Built Solution (2.3s)
+Build completed successfully (8661 jobs).

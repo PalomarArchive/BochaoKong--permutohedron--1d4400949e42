@@ -1,0 +1,9 @@
+{
+  "shell_exit_code": 0,
+  "systemd_main_process_status": 0,
+  "systemd_result": "success",
+  "service_runtime": "34min 31.027s",
+  "full_pipeline_marker": "PASS: all configured candidate checks",
+  "source_commit": "ae3d13659e04d886bf702e3dfa5249d750300f5c",
+  "recorded_utc": "2026-09-09T08:52:25Z"
+}

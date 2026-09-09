@@ -1,0 +1,174 @@
+{
+  "status": "PASS",
+  "source_commit": "ae3d13659e04d886bf702e3dfa5249d750300f5c",
+  "raw_log_sha256": "83792e5f441df5b1d77200bee38a720ed02d5ca5090b74e8838da6e9817e978f",
+  "raw_log_bytes": 815221,
+  "full_build_jobs": 8724,
+  "documentation_build_jobs": 26350,
+  "source_scan": {
+    "files": 49,
+    "unexpected_findings": 0,
+    "deliberate_challenge_holes": 18
+  },
+  "challenge_freezes": "all three match",
+  "challenge_isolation": "all three passed, Mathlib closure only",
+  "metadata": {
+    "template_validator": "passed",
+    "pinned_schema_validator": "passed"
+  },
+  "configurations": [
+    {
+      "path": "comparator-consequences.json",
+      "challenge_module": "ChallengeConsequences",
+      "solution_module": "PermutohedronSolution",
+      "declarations": [
+        "PermutohedronCover.generic_vertex_cover_lower_bound",
+        "PermutohedronCover.four_element_three_cover_pair_sums",
+        "PermutohedronCover.extremePoints_convexHull_vertexSet",
+        "PermutohedronCover.coe_affineSpan_vertexSet",
+        "PermutohedronCover.exists_affineHyperplane_of_isCoatom",
+        "PermutohedronCover.AffineHyperplane.exists_isCoatom",
+        "PermutohedronCover.dimension_one_intersectionCount_eq_zero",
+        "PermutohedronCover.dimension_one_vertex_cover_impossible"
+      ],
+      "comparator": "accepted",
+      "nanoda": "accepted",
+      "lean_default_kernel": "accepted"
+    },
+    {
+      "path": "comparator-monodromy.json",
+      "challenge_module": "ChallengeMonodromy",
+      "solution_module": "PermutohedronSolution",
+      "declarations": [
+        "PermutohedronCover.meridian_root_path_lifting_is_transposition",
+        "PermutohedronCover.large_circle_root_path_lifting_is_nCycle"
+      ],
+      "comparator": "accepted",
+      "nanoda": "accepted",
+      "lean_default_kernel": "accepted"
+    },
+    {
+      "path": "comparator.json",
+      "challenge_module": "PermutohedronChallenge",
+      "solution_module": "PermutohedronSolution",
+      "declarations": [
+        "PermutohedronCover.odd_hyperplane_vertex_bound",
+        "PermutohedronCover.odd_vertex_cover_lower_bound",
+        "PermutohedronCover.even_vertex_cover_lower_bound",
+        "PermutohedronCover.distinct_critical_values_hyperplane_bound",
+        "PermutohedronCover.distinct_critical_values_cover_lower_bound",
+        "PermutohedronCover.coordinate_vertex_cover_exists",
+        "PermutohedronCover.even_standard_vertex_cover_exists",
+        "PermutohedronCover.fiberPolynomial_at_product"
+      ],
+      "comparator": "accepted",
+      "nanoda": "accepted",
+      "lean_default_kernel": "accepted"
+    }
+  ],
+  "axioms": {
+    "PermutohedronCover.meridian_root_path_lifting_is_transposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.large_circle_root_path_lifting_is_nCycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.generic_vertex_cover_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.four_element_three_cover_pair_sums": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.extremePoints_convexHull_vertexSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.coe_affineSpan_vertexSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.exists_affineHyperplane_of_isCoatom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.AffineHyperplane.exists_isCoatom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.dimension_one_intersectionCount_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.dimension_one_vertex_cover_impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.odd_hyperplane_vertex_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.odd_vertex_cover_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.even_vertex_cover_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.distinct_critical_values_hyperplane_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.distinct_critical_values_cover_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.coordinate_vertex_cover_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.even_standard_vertex_cover_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PermutohedronCover.fiberPolynomial_at_product": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "proof_source_clean_before_and_after": true,
+  "process": {
+    "shell_exit_code": 0,
+    "systemd_main_process_status": 0,
+    "systemd_result": "success",
+    "service_runtime": "34min 31.027s",
+    "full_pipeline_marker": "PASS: all configured candidate checks",
+    "source_commit": "ae3d13659e04d886bf702e3dfa5249d750300f5c",
+    "recorded_utc": "2026-09-09T08:52:25Z"
+  },
+  "source_files_rehashed": 175,
+  "project_documentation_pages": 45,
+  "systemd_raw_log_sha256": "81d6db10878ab44c24d1c7fb837f25a56b6042b505d259a4b073b90a40aeb937"
+}

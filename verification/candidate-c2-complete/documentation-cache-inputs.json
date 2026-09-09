@@ -1,0 +1,320 @@
+{
+  "source_realpath": "/tmp/permutohedron-c2-ae3d1365/source",
+  "package_realpaths": {
+    "BibtexQuery": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/BibtexQuery",
+    "ClassicalComplexWPT": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/ClassicalComplexWPT",
+    "Cli": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/Cli",
+    "LeanSearchClient": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/LeanSearchClient",
+    "MD4Lean": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/MD4Lean",
+    "Qq": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/Qq",
+    "UnicodeBasic": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/UnicodeBasic",
+    "aesop": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/aesop",
+    "batteries": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/batteries",
+    "doc-gen4": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/doc-gen4",
+    "importGraph": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/importGraph",
+    "leansqlite": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/leansqlite",
+    "mathlib": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/mathlib",
+    "plausible": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/plausible",
+    "proofwidgets": "/tmp/permutohedron-c2-ae3d1365/source/.lake/packages/proofwidgets"
+  },
+  "environment": {
+    "DOCGEN_SRC": "file",
+    "DISABLE_EQUATIONS": "1",
+    "lean_sysroot": "/home/kbc.guest/.elan/toolchains/leanprover--lean4---v4.32.0"
+  },
+  "tracked_inputs": {
+    "ChallengeConsequences.lean": {
+      "bytes": 4191,
+      "sha256": "c829ca01172ff7230346392351d1785aca6b750d96a7cd367935a8d4c244594e"
+    },
+    "ChallengeMonodromy.lean": {
+      "bytes": 3410,
+      "sha256": "d7c3dae7ebad212485a743b47cf122eedecc866b776052d6531bcb320774df32"
+    },
+    "PermutohedronChallenge.lean": {
+      "bytes": 4452,
+      "sha256": "ce77896efb1b112ca8128326072176ad5a70278de01d979b11fe107774ca7760"
+    },
+    "PermutohedronCover.lean": {
+      "bytes": 292,
+      "sha256": "7fc239b57446f3d0dc173d10304dc179cc6644cbc02d7dd117d83e90493dd211"
+    },
+    "PermutohedronCover/AnalyticNorm.lean": {
+      "bytes": 14947,
+      "sha256": "7f15ac1e19e29ab558de39dd6f9032cf99f770eb9a1275b16c8b31172c11a9b3"
+    },
+    "PermutohedronCover/Basic.lean": {
+      "bytes": 2236,
+      "sha256": "45d0e64259a2139b93c0b515b678de3cfebe7a39a69e3c858f9dcb38f5fb7d79"
+    },
+    "PermutohedronCover/BranchSeparators.lean": {
+      "bytes": 11580,
+      "sha256": "349f4fda3e0c330ae3169c6845314a11804a8e92f1d0b137fcb17ce44961bfe9"
+    },
+    "PermutohedronCover/Consequences.lean": {
+      "bytes": 2319,
+      "sha256": "21658089ac9e335b74b6e16247ac26cd8a0b8932ca1f3c5dcc65566adfff0ac6"
+    },
+    "PermutohedronCover/ConvexVertices.lean": {
+      "bytes": 2258,
+      "sha256": "d68ce52c5304f6054826f3a1458ce298035d89ae704f928220763468df10fba2"
+    },
+    "PermutohedronCover/CoveringNumbers.lean": {
+      "bytes": 7080,
+      "sha256": "37c6703d13e4077dcebdc16768d53ba84e994b09e1f628ed84ccb3f242303bcb"
+    },
+    "PermutohedronCover/CriticalValues.lean": {
+      "bytes": 11175,
+      "sha256": "7b448f840fc93f30324c19aead89bbd4f196e57a58ba38013b2e00f5fcc22ed8"
+    },
+    "PermutohedronCover/CurveConnectedness.lean": {
+      "bytes": 5091,
+      "sha256": "6288d0092aa0a0c44df691de84415def55457a39c1d223de40bdeac300701c64"
+    },
+    "PermutohedronCover/CurveGeometry.lean": {
+      "bytes": 25950,
+      "sha256": "469c90aa9f950796c462f3bf66c766bad275a611b27ba88c6d4297b977491430"
+    },
+    "PermutohedronCover/DimensionOne.lean": {
+      "bytes": 1678,
+      "sha256": "93099358720d6f3407df86fc8f0086cab85226e8a3b43b243346f0bf24b6e5fb"
+    },
+    "PermutohedronCover/EuclideanLocalMonodromy.lean": {
+      "bytes": 3164,
+      "sha256": "9ef608f5fe17ae395cbd44636de96fd15794ce4fa3c23e6473bc1acf4d176be3"
+    },
+    "PermutohedronCover/EuclideanRamification.lean": {
+      "bytes": 6332,
+      "sha256": "4a67a6721a360573695dae1783653a1229a585f262d147b9aba3784806fa58be"
+    },
+    "PermutohedronCover/EvenReduction.lean": {
+      "bytes": 11301,
+      "sha256": "cf990576e23cdc6fde9449682f99f5543297df5cef51c6cf20eb57e934ea2acf"
+    },
+    "PermutohedronCover/FiniteMeridianSystem.lean": {
+      "bytes": 4552,
+      "sha256": "e5063127e37b4c8e39680a1439dfd98f16531de94208ef34bad4ae5693bfc282"
+    },
+    "PermutohedronCover/FourElement.lean": {
+      "bytes": 3052,
+      "sha256": "c84ab9549a52213fa096d7aade781fd1c610d30883978e140baeb15e657d2fae"
+    },
+    "PermutohedronCover/FullMonodromy.lean": {
+      "bytes": 6686,
+      "sha256": "783ad8c5f6651bc70d43828b6ecc5311cb59cc1ecffb3eda24af044b1eec3cd0"
+    },
+    "PermutohedronCover/GenericCriticalValues.lean": {
+      "bytes": 17853,
+      "sha256": "a57280b2c8ead740f47be3b9beaee8d4ccd6927d155bd0bb9857c931f3f3e787"
+    },
+    "PermutohedronCover/GenericDensity.lean": {
+      "bytes": 2213,
+      "sha256": "5449ebf09bcd88df2755273bb8d478076b001c8a453fea65bf4277bbff7f8fe0"
+    },
+    "PermutohedronCover/GenericWitness.lean": {
+      "bytes": 10660,
+      "sha256": "91bee59ec3348db6373fc4db8f9e27467ad653b0291cfa3d903a6b8320ccbb53"
+    },
+    "PermutohedronCover/GeometricConsequences.lean": {
+      "bytes": 3036,
+      "sha256": "20835f05cee971d5ef356640da8758d90c850c1832f98cab8bfaeaff3b69830a"
+    },
+    "PermutohedronCover/HyperplaneBound.lean": {
+      "bytes": 790,
+      "sha256": "c65f79e2b099e6c499dde248ea4ebc4368a9b2c166b4ce50da619336c77564e2"
+    },
+    "PermutohedronCover/Hyperplanes.lean": {
+      "bytes": 11521,
+      "sha256": "1f4b8975730d03eecc7980aa5b4cf1a4b8423993d5a3989dc33107bd14dd0f40"
+    },
+    "PermutohedronCover/InfinityMonodromy.lean": {
+      "bytes": 25576,
+      "sha256": "7c279096a5a3ae81a1b4b9f1020a2e62cb743fcf40a943b1e04299d7af9bf784"
+    },
+    "PermutohedronCover/IntersectionBound.lean": {
+      "bytes": 7174,
+      "sha256": "e864e69b6211459109e4bf1faa165e3125cf86e0c72162a072d8947c58709f8a"
+    },
+    "PermutohedronCover/LocalBranchLifting.lean": {
+      "bytes": 10890,
+      "sha256": "92d34dc08dc5e62659fdba0db03d999dc280bd2100ab66b7811a63035339ac47"
+    },
+    "PermutohedronCover/LocalMonodromy.lean": {
+      "bytes": 26293,
+      "sha256": "7fb22d6d1fbf881d3e2dfe61e352130fb80bf68cf4a9c5e411f5860a5fc2b19c"
+    },
+    "PermutohedronCover/Main.lean": {
+      "bytes": 2856,
+      "sha256": "e05f136faccbd84166d64a7b73618a389f90049efee7efdbf17b8e6205f804fe"
+    },
+    "PermutohedronCover/MeridianRadii.lean": {
+      "bytes": 3770,
+      "sha256": "23b4b146ce455db94f9ffa43c12ea0635ab826151ca645c6c6b03d87bc13ce95"
+    },
+    "PermutohedronCover/Meridians.lean": {
+      "bytes": 8362,
+      "sha256": "356a045d3528ba0ca340c702c7352dcdb2aa4e13841e74e080897b7a9ab1a042"
+    },
+    "PermutohedronCover/MonodromyBasepoint.lean": {
+      "bytes": 3072,
+      "sha256": "6d07bea1e454e157f0b56a1abc10846dd8fd52c17a120ca6c52b4c76fdb7cbc8"
+    },
+    "PermutohedronCover/MonodromyContracts.lean": {
+      "bytes": 7727,
+      "sha256": "86ed0dabe422dd27b12b952f5f1fba6f47d6ac1ebbdefd83249b317b695c59a2"
+    },
+    "PermutohedronCover/NormPolynomial.lean": {
+      "bytes": 12465,
+      "sha256": "c22249b3698aa4199f1e3d3209ca0f5d682b9726474b9f9c6272a2067ed35e54"
+    },
+    "PermutohedronCover/OddCriticalValues.lean": {
+      "bytes": 15061,
+      "sha256": "401821088f9b613e718324ad701d978cd4873bda184f2a320081a733e497a812"
+    },
+    "PermutohedronCover/OrderedCoverTopology.lean": {
+      "bytes": 16428,
+      "sha256": "fca4b632bfda663d35ede590b359896a9576e2ae1bf2d30eebc9030a8bf95e06"
+    },
+    "PermutohedronCover/OrderedRootCover.lean": {
+      "bytes": 17649,
+      "sha256": "434d4da9835450e8367b761d0c282b6ba63578d5121e314441594256493de772"
+    },
+    "PermutohedronCover/PowerCycle.lean": {
+      "bytes": 9172,
+      "sha256": "dc0714c03bfbced1ff40cea2079ee9652ea54d89789be9f8b09ff7993e8a7630"
+    },
+    "PermutohedronCover/QuarticAlgebra.lean": {
+      "bytes": 2869,
+      "sha256": "9a8d9347489748462310d154daa5342d71290be6e4c76a91c9e1951979e969a5"
+    },
+    "PermutohedronCover/RealCriticalPoints.lean": {
+      "bytes": 17788,
+      "sha256": "a379ba650713fe533edfdbc7d247f5b4ce3539b7f121e35d00fa305c74b75fee"
+    },
+    "PermutohedronCover/RealPuncturedPlane.lean": {
+      "bytes": 44284,
+      "sha256": "d7666263da7571a3aa21b932726f2cb27b0351ecba6a677a55f43e9a5a3ea13b"
+    },
+    "PermutohedronCover/RootCover.lean": {
+      "bytes": 26233,
+      "sha256": "ec88518e759dab0efd3b05ef2d72ab3d68f6dd90847161116c546e79de102eec"
+    },
+    "PermutohedronCover/SymmetricMonodromy.lean": {
+      "bytes": 8044,
+      "sha256": "343e2f4a62717a29dab278f4dbf282ebefe643856fd005b842fad6a5588c9c91"
+    },
+    "PermutohedronCover/SymmetricPolynomials.lean": {
+      "bytes": 10380,
+      "sha256": "033c937647c606beb45023485ee29f70c6b929bc5eac5f8f21548bef8b6edf2d"
+    },
+    "PermutohedronCover/Vertices.lean": {
+      "bytes": 1692,
+      "sha256": "5908080857125b46c0d0825e502c34df8a7a7d34014e53ee311611fa696cdbb9"
+    },
+    "PermutohedronCover/WPTBridge.lean": {
+      "bytes": 13612,
+      "sha256": "b044ac0f8f3fb7ed2d849006691570891b1e71cfe730aa5dcad39bf9bad03c92"
+    },
+    "PermutohedronSolution.lean": {
+      "bytes": 191,
+      "sha256": "49e3098f2d82b4ad5c4554c424bf3fdfa4f26ac0c5c64d4c705d89f24ea98bef"
+    },
+    "docbuild/lake-manifest.json": {
+      "bytes": 5968,
+      "sha256": "c55d20007e243cb14acad066bd654975430bc0fd22361307509766f5c9083b7c"
+    },
+    "docbuild/lakefile.toml": {
+      "bytes": 294,
+      "sha256": "3ddbc22ad4b5525252b66408438b8a841a8a772914f396238427a7fadc6a84ca"
+    },
+    "docbuild/lean-toolchain": {
+      "bytes": 25,
+      "sha256": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e"
+    },
+    "lake-manifest.json": {
+      "bytes": 3961,
+      "sha256": "0c3344cdb5b2d29a93ef9c3b4681f55883a6c31e27797d5c8786c75a280c8f80"
+    },
+    "lakefile.toml": {
+      "bytes": 888,
+      "sha256": "29b0191433b3aca16b6b1ca78944c2944c5e41290ca8bbf8f0125a1e087e932e"
+    },
+    "lean-toolchain": {
+      "bytes": 25,
+      "sha256": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e"
+    },
+    "scripts/audit-axioms.py": {
+      "bytes": 2195,
+      "sha256": "22614dceb669699d7441057d001950a15ef56d2e4928bc27ea017780671a3652"
+    },
+    "scripts/audit-dependencies.py": {
+      "bytes": 2751,
+      "sha256": "0ef63c6c33016477b8580f4a5ed3df63aa573ae05daa8889d678ee683f95c8a3"
+    },
+    "scripts/audit-frozen-challenges.py": {
+      "bytes": 1857,
+      "sha256": "ad3b6d6ea5e43d94efbfab911688608850d00d3a981d260301dfd2cdab9564d0"
+    },
+    "scripts/audit-source.py": {
+      "bytes": 3097,
+      "sha256": "2e309e45444faa3fbc93817bfa33c3b6db7f8be522145da5144dec291bb8c788"
+    },
+    "scripts/build-docs.sh": {
+      "bytes": 236,
+      "sha256": "7e6af2aa177b86176f7127857df94ce40cc0500ba5772dc53bc83090554a4820"
+    },
+    "scripts/clean-checkout.sh": {
+      "bytes": 1857,
+      "sha256": "07e846d06626eb7891cdaaa8c0494aa767c9496d07db58e72ba6f8f0a8c90197"
+    },
+    "scripts/isolate-all-challenges.py": {
+      "bytes": 1035,
+      "sha256": "5907121ba62092fb1c77787362782abe938d0a7d9a0ea68b4767c12bec2c13ed"
+    },
+    "scripts/isolate-challenge.py": {
+      "bytes": 2641,
+      "sha256": "df20c285d5cdd97bae3097f189967f0b8a8dae8cadef423d2cc518af9d3e90e6"
+    },
+    "scripts/landrun-wrapper.sh": {
+      "bytes": 1861,
+      "sha256": "1df02453c876edf109ffbdf1b3025ecabe31fef226356f06510966504c7dafd7"
+    },
+    "scripts/prepare-artifact-cache.py": {
+      "bytes": 3142,
+      "sha256": "da4296685ace12ab9d19ac931e582004c58f92fdc8adfc2de9a9dd55ae336d58"
+    },
+    "scripts/restore-pinned-dependencies.sh": {
+      "bytes": 390,
+      "sha256": "2b0527bf06887640c149e44ea871e82c85e07a0614b7c0348af6296c7dbe41eb"
+    },
+    "scripts/validate-formalization.rb": {
+      "bytes": 6215,
+      "sha256": "47eeb73febf48a2e23036e67f3223ea0562604139a7e97723c70cc4d5c269782"
+    },
+    "scripts/validate-metadata-schema.sh": {
+      "bytes": 857,
+      "sha256": "5481bd459ae0aae4ea789d48ec72793ac23164798f1b94a645d4845b96c75f7b"
+    },
+    "scripts/verify-all.sh": {
+      "bytes": 1454,
+      "sha256": "ddfdca3d21b5c0e1863ea218bb4dccc159e35da8f548778c09485275c288ff66"
+    },
+    "scripts/verify-comparator.sh": {
+      "bytes": 3582,
+      "sha256": "d1f6d8c9e618a52381262cedcb15c80d8bd3bf7afa95fe4de06ccc489923b600"
+    },
+    "verification/tool-pins.json": {
+      "bytes": 1795,
+      "sha256": "c88f51b1d4b0fd68020c2e3ba3f1c304b51b8b163b7dc03e30b669cb33bf1370"
+    }
+  },
+  "bibliographies": {
+    "docbuild/docs/references.json": {
+      "exists": false
+    },
+    "docbuild/docs/references.bib": {
+      "exists": false
+    }
+  },
+  "native_docgen_sha256": "20041574cfbb3a8fd38a43c9dd74ebbbcbdeb4d171cd1e2bcfff9d6afc189919"
+}

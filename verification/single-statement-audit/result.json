@@ -1,0 +1,127 @@
+{
+  "status": "PASS_SEMANTIC_FREEZE",
+  "baseline_commit": "141d1262bbe417f2701285aaa772e9196a08a478",
+  "unified_sha256": "ceb37083880b1fb8f5c9aaae6a6535db7881d3a39ea85436994944e5385622b4",
+  "config_sha256": "946361e97608750983bb2947059981aa3db51f23879d061c42ffa91857bb79e4",
+  "unified_lines": 261,
+  "unified_bytes": 13252,
+  "selected_theorem_names": [
+    "PermutohedronCover.AffineHyperplane.exists_isCoatom",
+    "PermutohedronCover.coe_affineSpan_vertexSet",
+    "PermutohedronCover.coordinate_vertex_cover_exists",
+    "PermutohedronCover.dimension_one_intersectionCount_eq_zero",
+    "PermutohedronCover.dimension_one_vertex_cover_impossible",
+    "PermutohedronCover.distinct_critical_values_cover_lower_bound",
+    "PermutohedronCover.distinct_critical_values_hyperplane_bound",
+    "PermutohedronCover.even_standard_vertex_cover_exists",
+    "PermutohedronCover.even_vertex_cover_lower_bound",
+    "PermutohedronCover.exists_affineHyperplane_of_isCoatom",
+    "PermutohedronCover.extremePoints_convexHull_vertexSet",
+    "PermutohedronCover.fiberPolynomial_at_product",
+    "PermutohedronCover.four_element_three_cover_pair_sums",
+    "PermutohedronCover.generic_vertex_cover_lower_bound",
+    "PermutohedronCover.large_circle_root_path_lifting_is_nCycle",
+    "PermutohedronCover.meridian_root_path_lifting_is_transposition",
+    "PermutohedronCover.odd_hyperplane_vertex_bound",
+    "PermutohedronCover.odd_vertex_cover_lower_bound"
+  ],
+  "fixed_explicit_declarations": [
+    "PermutohedronCover.AffineHyperplane",
+    "PermutohedronCover.AffineHyperplane.carrier",
+    "PermutohedronCover.HasDistinctCriticalValues",
+    "PermutohedronCover.IsAdmissible",
+    "PermutohedronCover.IsPolynomialLoopMonodromy",
+    "PermutohedronCover.IsVertexCover",
+    "PermutohedronCover.Point",
+    "PermutohedronCover.ambientHyperplane",
+    "PermutohedronCover.circleLoop",
+    "PermutohedronCover.criticalValueSet",
+    "PermutohedronCover.familyPolynomial",
+    "PermutohedronCover.fiberPolynomial",
+    "PermutohedronCover.generatingPolynomial",
+    "PermutohedronCover.hyperplaneCarrier",
+    "PermutohedronCover.intersectionCount",
+    "PermutohedronCover.permute",
+    "PermutohedronCover.positiveCircleLoop",
+    "PermutohedronCover.standardTuple",
+    "PermutohedronCover.tupleZariskiTopology",
+    "PermutohedronCover.vertexSet",
+    "PermutohedronCover.vertices"
+  ],
+  "fixed_declarations_reached_from_selected_types": 21,
+  "normalized_source_declarations_identical": 39,
+  "raw_elaborated_selected_theorem_types_identical": 18,
+  "mathlib_only_compilations_passed": 4,
+  "permitted_dependency_closure": [
+    "Cli",
+    "LeanSearchClient",
+    "Qq",
+    "aesop",
+    "batteries",
+    "importGraph",
+    "mathlib",
+    "plausible",
+    "proofwidgets"
+  ],
+  "environment_comparisons": [
+    {
+      "source": "legacy-main",
+      "environment_declarations": 42,
+      "raw_exact_equal": 42,
+      "binder_name_normalized_equal": 42
+    },
+    {
+      "source": "legacy-monodromy",
+      "environment_declarations": 17,
+      "raw_exact_equal": 17,
+      "binder_name_normalized_equal": 17
+    },
+    {
+      "source": "legacy-consequences",
+      "environment_declarations": 37,
+      "raw_exact_equal": 32,
+      "binder_name_normalized_equal": 37
+    }
+  ],
+  "preexisting_hygienic_binder_differences": [
+    {
+      "declaration": "PermutohedronCover.AffineHyperplane.noConfusionType",
+      "fields": [
+        "value"
+      ]
+    },
+    {
+      "declaration": "PermutohedronCover.AffineHyperplane.mk.inj",
+      "fields": [
+        "value",
+        "type"
+      ]
+    },
+    {
+      "declaration": "PermutohedronCover.AffineHyperplane.mk.injEq",
+      "fields": [
+        "value"
+      ]
+    },
+    {
+      "declaration": "PermutohedronCover.intersectionCount",
+      "fields": [
+        "value"
+      ]
+    },
+    {
+      "declaration": "PermutohedronCover.AffineHyperplane.ctorIdx",
+      "fields": [
+        "type"
+      ]
+    }
+  ],
+  "normalization_scope": "Only names of lam/forallE/letE binders; constants, metadata, binder info, levels and available proof bodies retained",
+  "raw_declaration_dump_sha256": {
+    "legacy-main": "80f8d6dbdaed98c7028661d3864944656ac021aed3b46b81cf77ca3e26fff7b7",
+    "legacy-monodromy": "bf75393a7fe0764dcf6c7879cb00c62af840a6b5614de3b08e8be6dd3583e344",
+    "legacy-consequences": "d0f9ec181f31f17feb745944ab722a9a31bb34658a0eaba259279d024e692abb",
+    "unified": "ef2e35c7bea6905544a28411025b195a3e343494f9aa5547981f09a8457492b7"
+  },
+  "limitation": "Does not replace actual unified Comparator or NanoDa/Lean replay"
+}

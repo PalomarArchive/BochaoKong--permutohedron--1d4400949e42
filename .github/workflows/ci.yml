@@ -1,0 +1,74 @@
+name: Lean and independent verification
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: ruby verification/template-tests/validate_formalization_test.rb
+      - run: ruby verification/submission-metadata-tests.rb
+      - run: python3 -B verification/test_single_submission.py
+      - run: bash verification/template-tests/landrun_wrapper_test.sh
+      - run: ruby scripts/validate-formalization.rb
+      - run: ruby scripts/validate-submission-metadata.rb
+      - run: ./scripts/validate-metadata-schema.sh
+      - run: python3 scripts/audit-single-submission.py
+      - run: python3 scripts/audit-source.py
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          build: true
+      - run: python3 scripts/audit-frozen-challenges.py comparator.json
+      - run: python3 scripts/audit-axioms.py comparator.json
+      - run: python3 scripts/isolate-all-challenges.py comparator.json
+  comparator:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          build: false
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e
+        with:
+          go-version: "1.24.0"
+          cache: false
+      - run: ./scripts/verify-comparator.sh comparator.json
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          build: false
+      - run: ./scripts/build-docs.sh
+        env:
+          DOCGEN_SRC: github
+      - run: python3 scripts/check-documentation.py --source-mode github
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: api-documentation
+          path: docbuild/.lake/build/doc
+          if-no-files-found: error

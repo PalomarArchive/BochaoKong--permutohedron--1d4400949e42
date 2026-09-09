@@ -1,0 +1,45 @@
+import @MODULE@
+
+open Lean
+
+-- This audit-only transformation changes bound-variable names and nothing else.
+-- Constants, proof terms, metadata, binder information, and universes are retained.
+private def normalizeBinderNames : Expr → Expr
+  | .app f a => .app (normalizeBinderNames f) (normalizeBinderNames a)
+  | .lam _ t b bi => .lam .anonymous (normalizeBinderNames t) (normalizeBinderNames b) bi
+  | .forallE _ t b bi => .forallE .anonymous (normalizeBinderNames t) (normalizeBinderNames b) bi
+  | .letE _ t v b nd =>
+      .letE .anonymous (normalizeBinderNames t) (normalizeBinderNames v)
+        (normalizeBinderNames b) nd
+  | .mdata md b => .mdata md (normalizeBinderNames b)
+  | .proj n i b => .proj n i (normalizeBinderNames b)
+  | e => e
+
+run_cmd do
+  let env ← getEnv
+  let mut entries : Array Json := #[]
+  for (n, info) in env.constants.toList do
+    if "PermutohedronCover.".isPrefixOf n.toString ||
+        "_private.@MODULE@.".isPrefixOf n.toString then
+      let kind := match info with
+        | .axiomInfo _ => "axiom"
+        | .defnInfo _ => "definition"
+        | .thmInfo _ => "theorem"
+        | .opaqueInfo _ => "opaque"
+        | .quotInfo _ => "quotient"
+        | .inductInfo _ => "inductive"
+        | .ctorInfo _ => "constructor"
+        | .recInfo _ => "recursor"
+      entries := entries.push <| Json.mkObj [
+        ("name", toJson n.toString), ("kind", toJson kind),
+        ("type", toJson (reprStr info.type)),
+        ("value", toJson ((info.value? true).map reprStr)),
+        ("type_alpha", toJson (reprStr (normalizeBinderNames info.type))),
+        ("value_alpha", toJson ((info.value? true).map
+          (fun e => reprStr (normalizeBinderNames e)))),
+        ("type_constants", toJson (info.type.getUsedConstants.map Name.toString)),
+        ("value_constants", toJson ((info.value? true).map
+          (fun e => e.getUsedConstants.map Name.toString))),
+        ("levels", toJson (info.levelParams.map Name.toString)),
+        ("unsafe", toJson info.isUnsafe), ("partial", toJson info.isPartial)]
+  IO.FS.writeFile "@OUTPUT@" (Json.arr entries).pretty

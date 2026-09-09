@@ -1,0 +1,14 @@
+{
+  "status": "DEVELOPMENT_BUILD_PASSED",
+  "process_exit_code": 0,
+  "jobs": 24314,
+  "source_commit_certificate": false,
+  "reason": "Implementation changed during this Mac development build; corrected fresh Linux candidate must build its own documentation.",
+  "command": "./scripts/build-docs.sh",
+  "docgen_src": "file",
+  "docgen_revision": "092d6318789e7bb9160ade1e85bdbcc0abfd7f6e",
+  "decompressed_log_sha256": "1596ab2a86b54c6bef0d292d00c86f920c2b9e8b45bf5921ae1fa6d3e58f5f59",
+  "log_bytes": 602400,
+  "output_directory": "docbuild/.lake/build/doc",
+  "generated_tree_size_approx": "3.2 GiB including documentation database and intermediate data"
+}

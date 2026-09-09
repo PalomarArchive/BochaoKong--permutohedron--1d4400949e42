@@ -1,0 +1,47 @@
+{
+  "checked_utc": "2026-09-09",
+  "template": {
+    "url": "https://github.com/PalomarRegistry/PalomarTemplate",
+    "revision": "128a6c5ce5f48622e69927ccd639cbff401022e8"
+  },
+  "policy": {
+    "url": "https://github.com/PalomarRegistry/PalomarPolicy",
+    "revision": "e9c8c238f5695b10f75db7175648a1d0195352c1"
+  },
+  "submission": {
+    "url": "https://github.com/PalomarRegistry/PalomarSubmission",
+    "revision": "ef2fa1eadcb246c2346ddba39b52eaa53d4bb763",
+    "minimum_lean": "v4.28.0"
+  },
+  "comparator": {
+    "url": "https://github.com/leanprover/comparator.git",
+    "revision": "68a064109f01c08f47c8edc9f51d6a2bbffaa188",
+    "lean_toolchain": "leanprover/lean4:v4.33.0-rc1"
+  },
+  "lean4export": {
+    "url": "https://github.com/leanprover/lean4export.git",
+    "revision": "4e7915201d3f9f04470d9eae002fa695f7cdc589",
+    "lean_toolchain": "leanprover/lean4:v4.32.0"
+  },
+  "nanoda": {
+    "url": "https://github.com/robsimmons/nanoda_lib.git",
+    "revision": "68d5ca9db226849b41a6fff59d796ff19d0a8840"
+  },
+  "landrun": {
+    "url": "https://github.com/zouuup/landrun",
+    "revision": "811cfff51ceaf3d9843708aa6d22e9b84ccac8b4"
+  },
+  "metadata_schema": {
+    "url": "https://github.com/mathlib-initiative/formalization.yaml",
+    "revision": "99c678e569c7c4c0772db297c5ddd5e4c9b6322e"
+  },
+  "doc_gen4": {
+    "url": "https://github.com/leanprover/doc-gen4.git",
+    "revision": "092d6318789e7bb9160ade1e85bdbcc0abfd7f6e"
+  },
+  "copied_template_files": {
+    "scripts/verify-comparator.sh": "c481ab46652e9f7f4c4ec10c1df2c2e63bb72d67bededaeb0bd87cff94debb17",
+    "scripts/landrun-wrapper.sh": "1df02453c876edf109ffbdf1b3025ecabe31fef226356f06510966504c7dafd7",
+    "scripts/validate-formalization.rb": "47eeb73febf48a2e23036e67f3223ea0562604139a7e97723c70cc4d5c269782"
+  }
+}

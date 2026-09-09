@@ -1,0 +1,31 @@
+{
+  "challenge_module": "PermutohedronChallenge",
+  "solution_module": "PermutohedronSolution",
+  "theorem_names": [
+    "PermutohedronCover.odd_hyperplane_vertex_bound",
+    "PermutohedronCover.odd_vertex_cover_lower_bound",
+    "PermutohedronCover.even_vertex_cover_lower_bound",
+    "PermutohedronCover.distinct_critical_values_hyperplane_bound",
+    "PermutohedronCover.distinct_critical_values_cover_lower_bound",
+    "PermutohedronCover.coordinate_vertex_cover_exists",
+    "PermutohedronCover.even_standard_vertex_cover_exists",
+    "PermutohedronCover.fiberPolynomial_at_product",
+    "PermutohedronCover.meridian_root_path_lifting_is_transposition",
+    "PermutohedronCover.large_circle_root_path_lifting_is_nCycle",
+    "PermutohedronCover.generic_vertex_cover_lower_bound",
+    "PermutohedronCover.four_element_three_cover_pair_sums",
+    "PermutohedronCover.extremePoints_convexHull_vertexSet",
+    "PermutohedronCover.coe_affineSpan_vertexSet",
+    "PermutohedronCover.exists_affineHyperplane_of_isCoatom",
+    "PermutohedronCover.AffineHyperplane.exists_isCoatom",
+    "PermutohedronCover.dimension_one_intersectionCount_eq_zero",
+    "PermutohedronCover.dimension_one_vertex_cover_impossible"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

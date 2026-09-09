@@ -1,0 +1,176 @@
+{
+  "scope": "project Lean source; excludes downloaded dependencies, verification experiments, and sources",
+  "checked_files": [
+    "ChallengeConsequences.lean",
+    "ChallengeMonodromy.lean",
+    "PermutohedronChallenge.lean",
+    "PermutohedronCover/AnalyticNorm.lean",
+    "PermutohedronCover/Basic.lean",
+    "PermutohedronCover/BranchSeparators.lean",
+    "PermutohedronCover/Consequences.lean",
+    "PermutohedronCover/ConvexVertices.lean",
+    "PermutohedronCover/CoveringNumbers.lean",
+    "PermutohedronCover/CriticalValues.lean",
+    "PermutohedronCover/CurveConnectedness.lean",
+    "PermutohedronCover/CurveGeometry.lean",
+    "PermutohedronCover/DimensionOne.lean",
+    "PermutohedronCover/EuclideanLocalMonodromy.lean",
+    "PermutohedronCover/EuclideanRamification.lean",
+    "PermutohedronCover/EvenReduction.lean",
+    "PermutohedronCover/FiniteMeridianSystem.lean",
+    "PermutohedronCover/FourElement.lean",
+    "PermutohedronCover/FullMonodromy.lean",
+    "PermutohedronCover/GenericCriticalValues.lean",
+    "PermutohedronCover/GenericDensity.lean",
+    "PermutohedronCover/GenericWitness.lean",
+    "PermutohedronCover/GeometricConsequences.lean",
+    "PermutohedronCover/HyperplaneBound.lean",
+    "PermutohedronCover/Hyperplanes.lean",
+    "PermutohedronCover/InfinityMonodromy.lean",
+    "PermutohedronCover/IntersectionBound.lean",
+    "PermutohedronCover/LocalBranchLifting.lean",
+    "PermutohedronCover/LocalMonodromy.lean",
+    "PermutohedronCover/Main.lean",
+    "PermutohedronCover/MeridianRadii.lean",
+    "PermutohedronCover/Meridians.lean",
+    "PermutohedronCover/MonodromyBasepoint.lean",
+    "PermutohedronCover/MonodromyContracts.lean",
+    "PermutohedronCover/NormPolynomial.lean",
+    "PermutohedronCover/OddCriticalValues.lean",
+    "PermutohedronCover/OrderedCoverTopology.lean",
+    "PermutohedronCover/OrderedRootCover.lean",
+    "PermutohedronCover/PowerCycle.lean",
+    "PermutohedronCover/QuarticAlgebra.lean",
+    "PermutohedronCover/RealCriticalPoints.lean",
+    "PermutohedronCover/RealPuncturedPlane.lean",
+    "PermutohedronCover/RootCover.lean",
+    "PermutohedronCover/SymmetricMonodromy.lean",
+    "PermutohedronCover/SymmetricPolynomials.lean",
+    "PermutohedronCover/Vertices.lean",
+    "PermutohedronCover/WPTBridge.lean",
+    "PermutohedronCover.lean",
+    "PermutohedronSolution.lean",
+    "scratch/FinalRealOddAxioms.lean",
+    "scratch/GenericAudit.lean",
+    "scratch/GenericCriticalValues.lean",
+    "scratch/GenericFinalAdditions.lean",
+    "scratch/GenericFinalAudit.lean",
+    "scratch/GenericPermute.lean",
+    "scratch/RealAxioms.lean",
+    "scratch/RealCriticalPoints.lean",
+    "scratch/Sequence.lean"
+  ],
+  "findings": [
+    {
+      "file": "ChallengeConsequences.lean",
+      "line": 57,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "ChallengeConsequences.lean",
+      "line": 63,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "ChallengeConsequences.lean",
+      "line": 68,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "ChallengeConsequences.lean",
+      "line": 74,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "ChallengeConsequences.lean",
+      "line": 81,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "ChallengeConsequences.lean",
+      "line": 87,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "ChallengeConsequences.lean",
+      "line": 92,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "ChallengeConsequences.lean",
+      "line": 97,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "ChallengeMonodromy.lean",
+      "line": 51,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "ChallengeMonodromy.lean",
+      "line": 70,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "PermutohedronChallenge.lean",
+      "line": 66,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "PermutohedronChallenge.lean",
+      "line": 72,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "PermutohedronChallenge.lean",
+      "line": 78,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "PermutohedronChallenge.lean",
+      "line": 85,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "PermutohedronChallenge.lean",
+      "line": 91,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "PermutohedronChallenge.lean",
+      "line": 97,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "PermutohedronChallenge.lean",
+      "line": 102,
+      "token": "sorry",
+      "challenge_hole": true
+    },
+    {
+      "file": "PermutohedronChallenge.lean",
+      "line": 107,
+      "token": "sorry",
+      "challenge_hole": true
+    }
+  ],
+  "unexpected_count": 0,
+  "challenge_holes": 18,
+  "note": "A source scan does not establish the exported axiom closure."
+}

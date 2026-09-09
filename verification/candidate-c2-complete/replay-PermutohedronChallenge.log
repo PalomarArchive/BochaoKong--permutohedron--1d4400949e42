@@ -1,0 +1,47 @@
+Building PermutohedronChallenge
+⚠ [8655/8656] Replayed PermutohedronChallenge
+warning: PermutohedronChallenge.lean:63:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:69:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:75:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:81:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:88:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:94:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:100:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:105:8: declaration uses `sorry`
+Build completed successfully (8656 jobs).
+Exporting #[Nat, String, String.mk, Char, Char.ofNat, List, Quot, Quot.mk, Quot.lift, Quot.ind, PermutohedronCover.odd_hyperplane_vertex_bound, PermutohedronCover.odd_vertex_cover_lower_bound, PermutohedronCover.even_vertex_cover_lower_bound, PermutohedronCover.distinct_critical_values_hyperplane_bound, PermutohedronCover.distinct_critical_values_cover_lower_bound, PermutohedronCover.coordinate_vertex_cover_exists, PermutohedronCover.even_standard_vertex_cover_exists, PermutohedronCover.fiberPolynomial_at_product, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList] from PermutohedronChallenge
+Building PermutohedronSolution
+⚠ [8700/8717] Replayed PermutohedronCover.CoveringNumbers
+warning: PermutohedronCover/CoveringNumbers.lean:45:4: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:62:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:85:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:100:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [pairHyperplane, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij, hki, hkj] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (8717 jobs).
+Exporting #[Nat, String, String.mk, Char, Char.ofNat, List, Quot, Quot.mk, Quot.lift, Quot.ind, PermutohedronCover.odd_hyperplane_vertex_bound, PermutohedronCover.odd_vertex_cover_lower_bound, PermutohedronCover.even_vertex_cover_lower_bound, PermutohedronCover.distinct_critical_values_hyperplane_bound, PermutohedronCover.distinct_critical_values_cover_lower_bound, PermutohedronCover.coordinate_vertex_cover_exists, PermutohedronCover.even_standard_vertex_cover_exists, PermutohedronCover.fiberPolynomial_at_product, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList] from PermutohedronSolution
+Running nanoda kernel on solution
+Nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!

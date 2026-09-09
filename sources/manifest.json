@@ -1,0 +1,77 @@
+[
+  {
+    "path": "sources/2305.06202v3/abs.html",
+    "bytes": 38368,
+    "sha256": "63aba5c2484ff6fbebfd551286a014fda53ba0eba9f7e6e3ad8ffccd69349728"
+  },
+  {
+    "path": "sources/2305.06202v3/paper.html",
+    "bytes": 179066,
+    "sha256": "e651381b2175f1d582620cfe34b5046f29e1f419e2c5e75cd5e30968766bdcd1"
+  },
+  {
+    "path": "sources/2305.06202v3/paper.pdf",
+    "bytes": 142173,
+    "sha256": "f959adaacc379c75a49655894b324df317dd056774f8579f70cff3418d045c3a"
+  },
+  {
+    "path": "sources/2305.06202v3/paper.txt",
+    "bytes": 26230,
+    "sha256": "420ca1067b8e2d4cdda83dd4f5426045d115341d4b4c36f4e8267eb2992e137f"
+  },
+  {
+    "path": "sources/2305.06202v3/source.gz",
+    "bytes": 9896,
+    "sha256": "51a596b0483975e903715823f1dccc5bdeaccf256b23f116da9e4c3c40c132eb"
+  },
+  {
+    "path": "sources/2305.06202v3/tex/source.tex",
+    "bytes": 28444,
+    "sha256": "8fdb9efb9ebeb2145bfb4dd08be758c375e13658e06f669aec10b4c70c9ee812"
+  },
+  {
+    "path": "sources/2509.13877v3/abs.html",
+    "bytes": 39373,
+    "sha256": "23f83eddb406dc03230fd411034927ecad401459ea289d815cd7601df1c0c1e5"
+  },
+  {
+    "path": "sources/2509.13877v3/paper.html",
+    "bytes": 160509,
+    "sha256": "e996b4d630a7266b6011bd17298b2fcbcb77b59517d5e6005393252490ae1ffa"
+  },
+  {
+    "path": "sources/2509.13877v3/paper.pdf",
+    "bytes": 319836,
+    "sha256": "1b4b87e243480d5c002926ffa017e5027fbf6c395b722347a56466fa6db3c093"
+  },
+  {
+    "path": "sources/2509.13877v3/paper.txt",
+    "bytes": 18602,
+    "sha256": "951696cb901f689bf8651144274e92ea979ddf7f01349b277f44325f62cab6dc"
+  },
+  {
+    "path": "sources/2509.13877v3/source.gz",
+    "bytes": 21025,
+    "sha256": "d015a962bd4720f5cfe1250cce5eee195ed321730e14db6fb7e233c96b09397c"
+  },
+  {
+    "path": "sources/2509.13877v3/tex/00README.json",
+    "bytes": 292,
+    "sha256": "f18d8978581aa5e80d308b5b9e74f11f6d51993a7a357919ef4da27cd567d916"
+  },
+  {
+    "path": "sources/2509.13877v3/tex/loops.pdf",
+    "bytes": 14349,
+    "sha256": "7e7a23c8ff2d07ec3dcc5dcb24d1df613ef58e1a1a37ce204d4bcddde081fe98"
+  },
+  {
+    "path": "sources/2509.13877v3/tex/main.bib",
+    "bytes": 1787,
+    "sha256": "9237be7ac9bf24410b4b0886b9b8fbf435a480825fea39d7e3a69ed1f3618075"
+  },
+  {
+    "path": "sources/2509.13877v3/tex/main.tex",
+    "bytes": 17273,
+    "sha256": "c0b0021f5df05df2725d7504e5b9e8bd6189b70c7b3b3f4b47773098e7520673"
+  }
+]

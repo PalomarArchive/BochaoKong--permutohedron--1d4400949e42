@@ -1,0 +1,15 @@
+{
+  "challenge_module": "ChallengeMonodromy",
+  "solution_module": "PermutohedronSolution",
+  "theorem_names": [
+    "PermutohedronCover.meridian_root_path_lifting_is_transposition",
+    "PermutohedronCover.large_circle_root_path_lifting_is_nCycle"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

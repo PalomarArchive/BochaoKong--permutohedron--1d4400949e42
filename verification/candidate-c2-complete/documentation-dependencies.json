@@ -1,0 +1,148 @@
+{
+  "manifest": "docbuild/lake-manifest.json",
+  "declarations_only": false,
+  "passed": true,
+  "packages": [
+    {
+      "name": "PermutohedronCover",
+      "type": "path",
+      "target": "/tmp/permutohedron-c2-ae3d1365/source",
+      "contained": true
+    },
+    {
+      "name": "\u00abdoc-gen4\u00bb",
+      "type": "git",
+      "expected_revision": "092d6318789e7bb9160ade1e85bdbcc0abfd7f6e",
+      "expected_url": "https://github.com/leanprover/doc-gen4.git",
+      "actual_revision": "092d6318789e7bb9160ade1e85bdbcc0abfd7f6e",
+      "actual_url": "https://github.com/leanprover/doc-gen4.git",
+      "tracked_changes": ""
+    },
+    {
+      "name": "leansqlite",
+      "type": "git",
+      "expected_revision": "b2e8105c3507d81adaa531fda5990d14b631528f",
+      "expected_url": "https://github.com/leanprover/leansqlite",
+      "actual_revision": "b2e8105c3507d81adaa531fda5990d14b631528f",
+      "actual_url": "https://github.com/leanprover/leansqlite",
+      "tracked_changes": ""
+    },
+    {
+      "name": "UnicodeBasic",
+      "type": "git",
+      "expected_revision": "947120c17904da8fc89abe3616d57e1c3e13aa9c",
+      "expected_url": "https://github.com/fgdorais/lean4-unicode-basic",
+      "actual_revision": "947120c17904da8fc89abe3616d57e1c3e13aa9c",
+      "actual_url": "https://github.com/fgdorais/lean4-unicode-basic",
+      "tracked_changes": ""
+    },
+    {
+      "name": "BibtexQuery",
+      "type": "git",
+      "expected_revision": "b648facb6be09a29be636bbc02d28ddee77565c7",
+      "expected_url": "https://github.com/dupuisf/BibtexQuery",
+      "actual_revision": "b648facb6be09a29be636bbc02d28ddee77565c7",
+      "actual_url": "https://github.com/dupuisf/BibtexQuery",
+      "tracked_changes": ""
+    },
+    {
+      "name": "MD4Lean",
+      "type": "git",
+      "expected_revision": "31907cc18f48a95384f99cee5582c00fb39e0f67",
+      "expected_url": "https://github.com/acmepjz/md4lean",
+      "actual_revision": "31907cc18f48a95384f99cee5582c00fb39e0f67",
+      "actual_url": "https://github.com/acmepjz/md4lean",
+      "tracked_changes": ""
+    },
+    {
+      "name": "ClassicalComplexWPT",
+      "type": "git",
+      "expected_revision": "b4a7273fe5c9752753c52e10494097569089642d",
+      "expected_url": "https://github.com/BochaoKong/classical-complex-wpt.git",
+      "actual_revision": "b4a7273fe5c9752753c52e10494097569089642d",
+      "actual_url": "https://github.com/BochaoKong/classical-complex-wpt.git",
+      "tracked_changes": ""
+    },
+    {
+      "name": "mathlib",
+      "type": "git",
+      "expected_revision": "81a5d257c8e410db227a6665ed08f64fea08e997",
+      "expected_url": "https://github.com/leanprover-community/mathlib4.git",
+      "actual_revision": "81a5d257c8e410db227a6665ed08f64fea08e997",
+      "actual_url": "https://github.com/leanprover-community/mathlib4.git",
+      "tracked_changes": ""
+    },
+    {
+      "name": "plausible",
+      "type": "git",
+      "expected_revision": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+      "expected_url": "https://github.com/leanprover-community/plausible",
+      "actual_revision": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+      "actual_url": "https://github.com/leanprover-community/plausible",
+      "tracked_changes": ""
+    },
+    {
+      "name": "LeanSearchClient",
+      "type": "git",
+      "expected_revision": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "expected_url": "https://github.com/leanprover-community/LeanSearchClient",
+      "actual_revision": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "actual_url": "https://github.com/leanprover-community/LeanSearchClient",
+      "tracked_changes": ""
+    },
+    {
+      "name": "importGraph",
+      "type": "git",
+      "expected_revision": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+      "expected_url": "https://github.com/leanprover-community/import-graph",
+      "actual_revision": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+      "actual_url": "https://github.com/leanprover-community/import-graph",
+      "tracked_changes": ""
+    },
+    {
+      "name": "proofwidgets",
+      "type": "git",
+      "expected_revision": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+      "expected_url": "https://github.com/leanprover-community/ProofWidgets4",
+      "actual_revision": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+      "actual_url": "https://github.com/leanprover-community/ProofWidgets4",
+      "tracked_changes": ""
+    },
+    {
+      "name": "aesop",
+      "type": "git",
+      "expected_revision": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+      "expected_url": "https://github.com/leanprover-community/aesop",
+      "actual_revision": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+      "actual_url": "https://github.com/leanprover-community/aesop",
+      "tracked_changes": ""
+    },
+    {
+      "name": "Qq",
+      "type": "git",
+      "expected_revision": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+      "expected_url": "https://github.com/leanprover-community/quote4",
+      "actual_revision": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+      "actual_url": "https://github.com/leanprover-community/quote4",
+      "tracked_changes": ""
+    },
+    {
+      "name": "batteries",
+      "type": "git",
+      "expected_revision": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+      "expected_url": "https://github.com/leanprover-community/batteries",
+      "actual_revision": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+      "actual_url": "https://github.com/leanprover-community/batteries",
+      "tracked_changes": ""
+    },
+    {
+      "name": "Cli",
+      "type": "git",
+      "expected_revision": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+      "expected_url": "https://github.com/leanprover/lean4-cli",
+      "actual_revision": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+      "actual_url": "https://github.com/leanprover/lean4-cli",
+      "tracked_changes": ""
+    }
+  ]
+}

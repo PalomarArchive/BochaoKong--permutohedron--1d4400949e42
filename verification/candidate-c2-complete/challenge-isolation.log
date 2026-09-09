@@ -1,0 +1,31 @@
+Challenge SHA256: c829ca01172ff7230346392351d1785aca6b750d96a7cd367935a8d4c244594e
+Permitted package closure: Cli, LeanSearchClient, Qq, aesop, batteries, importGraph, mathlib, plausible, proofwidgets
+Command: /home/kbc.guest/.elan/toolchains/leanprover--lean4---v4.32.0/bin/lean --root=/tmp/permutohedron-challenge-isolation-h56yogpv /tmp/permutohedron-challenge-isolation-h56yogpv/ChallengeConsequences.lean -o /tmp/permutohedron-challenge-isolation-h56yogpv/ChallengeConsequences.olean
+/tmp/permutohedron-challenge-isolation-h56yogpv/ChallengeConsequences.lean:48:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-h56yogpv/ChallengeConsequences.lean:60:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-h56yogpv/ChallengeConsequences.lean:66:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-h56yogpv/ChallengeConsequences.lean:71:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-h56yogpv/ChallengeConsequences.lean:77:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-h56yogpv/ChallengeConsequences.lean:84:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-h56yogpv/ChallengeConsequences.lean:90:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-h56yogpv/ChallengeConsequences.lean:95:8: warning: declaration uses `sorry`
+PASS: copied Challenge compiled without project/WPT paths on LEAN_PATH
+Challenge SHA256: d7c3dae7ebad212485a743b47cf122eedecc866b776052d6531bcb320774df32
+Permitted package closure: Cli, LeanSearchClient, Qq, aesop, batteries, importGraph, mathlib, plausible, proofwidgets
+Command: /home/kbc.guest/.elan/toolchains/leanprover--lean4---v4.32.0/bin/lean --root=/tmp/permutohedron-challenge-isolation-k2ygv1gz /tmp/permutohedron-challenge-isolation-k2ygv1gz/ChallengeMonodromy.lean -o /tmp/permutohedron-challenge-isolation-k2ygv1gz/ChallengeMonodromy.olean
+/tmp/permutohedron-challenge-isolation-k2ygv1gz/ChallengeMonodromy.lean:43:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-k2ygv1gz/ChallengeMonodromy.lean:53:8: warning: declaration uses `sorry`
+PASS: copied Challenge compiled without project/WPT paths on LEAN_PATH
+Challenge SHA256: ce77896efb1b112ca8128326072176ad5a70278de01d979b11fe107774ca7760
+Permitted package closure: Cli, LeanSearchClient, Qq, aesop, batteries, importGraph, mathlib, plausible, proofwidgets
+Command: /home/kbc.guest/.elan/toolchains/leanprover--lean4---v4.32.0/bin/lean --root=/tmp/permutohedron-challenge-isolation-91daes02 /tmp/permutohedron-challenge-isolation-91daes02/PermutohedronChallenge.lean -o /tmp/permutohedron-challenge-isolation-91daes02/PermutohedronChallenge.olean
+/tmp/permutohedron-challenge-isolation-91daes02/PermutohedronChallenge.lean:63:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-91daes02/PermutohedronChallenge.lean:69:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-91daes02/PermutohedronChallenge.lean:75:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-91daes02/PermutohedronChallenge.lean:81:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-91daes02/PermutohedronChallenge.lean:88:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-91daes02/PermutohedronChallenge.lean:94:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-91daes02/PermutohedronChallenge.lean:100:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-91daes02/PermutohedronChallenge.lean:105:8: warning: declaration uses `sorry`
+PASS: copied Challenge compiled without project/WPT paths on LEAN_PATH
+PASS: all 3 independently configured Challenges compiled

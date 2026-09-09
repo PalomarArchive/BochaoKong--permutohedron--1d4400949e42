@@ -1,0 +1,642 @@
+Running as unit: permutohedron-c1-full-7ca7f7a.service; invocation ID: 50de8f0cc3fb4a23ada5a8ec7d5b08b6
+Source commit: 7ca7f7a21da74b1f5ae9199cbff2441077ee4b27
+Wed Sep  9 07:41:09 UTC 2026
+{
+  "manifest": "lake-manifest.json",
+  "declarations_only": true,
+  "passed": true,
+  "packages": [
+    {
+      "name": "ClassicalComplexWPT",
+      "type": "git",
+      "expected_revision": "b4a7273fe5c9752753c52e10494097569089642d",
+      "expected_url": "https://github.com/BochaoKong/classical-complex-wpt.git"
+    },
+    {
+      "name": "mathlib",
+      "type": "git",
+      "expected_revision": "81a5d257c8e410db227a6665ed08f64fea08e997",
+      "expected_url": "https://github.com/leanprover-community/mathlib4.git"
+    },
+    {
+      "name": "plausible",
+      "type": "git",
+      "expected_revision": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+      "expected_url": "https://github.com/leanprover-community/plausible"
+    },
+    {
+      "name": "LeanSearchClient",
+      "type": "git",
+      "expected_revision": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "expected_url": "https://github.com/leanprover-community/LeanSearchClient"
+    },
+    {
+      "name": "importGraph",
+      "type": "git",
+      "expected_revision": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+      "expected_url": "https://github.com/leanprover-community/import-graph"
+    },
+    {
+      "name": "proofwidgets",
+      "type": "git",
+      "expected_revision": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+      "expected_url": "https://github.com/leanprover-community/ProofWidgets4"
+    },
+    {
+      "name": "aesop",
+      "type": "git",
+      "expected_revision": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+      "expected_url": "https://github.com/leanprover-community/aesop"
+    },
+    {
+      "name": "Qq",
+      "type": "git",
+      "expected_revision": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+      "expected_url": "https://github.com/leanprover-community/quote4"
+    },
+    {
+      "name": "batteries",
+      "type": "git",
+      "expected_revision": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+      "expected_url": "https://github.com/leanprover-community/batteries"
+    },
+    {
+      "name": "Cli",
+      "type": "git",
+      "expected_revision": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+      "expected_url": "https://github.com/leanprover/lean4-cli"
+    }
+  ]
+}
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 8639 file(s)
+{
+  "manifest": "lake-manifest.json",
+  "declarations_only": false,
+  "passed": true,
+  "packages": [
+    {
+      "name": "ClassicalComplexWPT",
+      "type": "git",
+      "expected_revision": "b4a7273fe5c9752753c52e10494097569089642d",
+      "expected_url": "https://github.com/BochaoKong/classical-complex-wpt.git",
+      "actual_revision": "b4a7273fe5c9752753c52e10494097569089642d",
+      "actual_url": "https://github.com/BochaoKong/classical-complex-wpt.git",
+      "tracked_changes": ""
+    },
+    {
+      "name": "mathlib",
+      "type": "git",
+      "expected_revision": "81a5d257c8e410db227a6665ed08f64fea08e997",
+      "expected_url": "https://github.com/leanprover-community/mathlib4.git",
+      "actual_revision": "81a5d257c8e410db227a6665ed08f64fea08e997",
+      "actual_url": "https://github.com/leanprover-community/mathlib4.git",
+      "tracked_changes": ""
+    },
+    {
+      "name": "plausible",
+      "type": "git",
+      "expected_revision": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+      "expected_url": "https://github.com/leanprover-community/plausible",
+      "actual_revision": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+      "actual_url": "https://github.com/leanprover-community/plausible",
+      "tracked_changes": ""
+    },
+    {
+      "name": "LeanSearchClient",
+      "type": "git",
+      "expected_revision": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "expected_url": "https://github.com/leanprover-community/LeanSearchClient",
+      "actual_revision": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "actual_url": "https://github.com/leanprover-community/LeanSearchClient",
+      "tracked_changes": ""
+    },
+    {
+      "name": "importGraph",
+      "type": "git",
+      "expected_revision": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+      "expected_url": "https://github.com/leanprover-community/import-graph",
+      "actual_revision": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+      "actual_url": "https://github.com/leanprover-community/import-graph",
+      "tracked_changes": ""
+    },
+    {
+      "name": "proofwidgets",
+      "type": "git",
+      "expected_revision": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+      "expected_url": "https://github.com/leanprover-community/ProofWidgets4",
+      "actual_revision": "6e311e2a844da9b2cc3971187df2fe0066947b93",
+      "actual_url": "https://github.com/leanprover-community/ProofWidgets4",
+      "tracked_changes": ""
+    },
+    {
+      "name": "aesop",
+      "type": "git",
+      "expected_revision": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+      "expected_url": "https://github.com/leanprover-community/aesop",
+      "actual_revision": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+      "actual_url": "https://github.com/leanprover-community/aesop",
+      "tracked_changes": ""
+    },
+    {
+      "name": "Qq",
+      "type": "git",
+      "expected_revision": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+      "expected_url": "https://github.com/leanprover-community/quote4",
+      "actual_revision": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+      "actual_url": "https://github.com/leanprover-community/quote4",
+      "tracked_changes": ""
+    },
+    {
+      "name": "batteries",
+      "type": "git",
+      "expected_revision": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+      "expected_url": "https://github.com/leanprover-community/batteries",
+      "actual_revision": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+      "actual_url": "https://github.com/leanprover-community/batteries",
+      "tracked_changes": ""
+    },
+    {
+      "name": "Cli",
+      "type": "git",
+      "expected_revision": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+      "expected_url": "https://github.com/leanprover/lean4-cli",
+      "actual_revision": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+      "actual_url": "https://github.com/leanprover/lean4-cli",
+      "tracked_changes": ""
+    }
+  ]
+}
+✔ [8655/8716] Built PermutohedronCover.SymmetricMonodromy (3.6s)
+✔ [8656/8716] Built PermutohedronCover.MeridianRadii (3.5s)
+✔ [8657/8716] Built ClassicalComplexWPT.Basic (4.5s)
+✔ [8658/8720] Built PermutohedronCover.Meridians (6.4s)
+✔ [8659/8720] Built PermutohedronCover.PowerCycle (6.7s)
+✔ [8660/8720] Built PermutohedronCover.BranchSeparators (8.2s)
+✔ [8661/8722] Built PermutohedronCover.Basic (10s)
+✔ [8663/8724] Built ClassicalComplexWPT.ExactOrder (5.2s)
+✔ [8664/8724] Built PermutohedronCover.GenericDensity (11s)
+✔ [8665/8724] Built PermutohedronCover.GenericWitness (12s)
+✔ [8666/8724] Built PermutohedronCover.QuarticAlgebra (12s)
+⚠ [8667/8724] Built PermutohedronChallenge (9.9s)
+warning: PermutohedronChallenge.lean:63:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:69:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:75:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:81:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:88:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:94:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:100:8: declaration uses `sorry`
+warning: PermutohedronChallenge.lean:105:8: declaration uses `sorry`
+✔ [8669/8724] Built ClassicalComplexWPT.WeightedSeries (19s)
+✔ [8670/8724] Built PermutohedronCover.RealPuncturedPlane (13s)
+✔ [8671/8724] Built PermutohedronCover.ConvexVertices (9.2s)
+⚠ [8672/8724] Built ChallengeMonodromy (10s)
+warning: ChallengeMonodromy.lean:43:8: declaration uses `sorry`
+warning: ChallengeMonodromy.lean:53:8: declaration uses `sorry`
+✔ [8674/8724] Built ClassicalComplexWPT.AnalyticSeries (4.6s)
+✔ [8675/8724] Built PermutohedronCover.RealCriticalPoints (10s)
+✔ [8676/8724] Built PermutohedronCover.Vertices (8.0s)
+✔ [8677/8724] Built PermutohedronCover.SymmetricPolynomials (9.3s)
+✔ [8678/8724] Built PermutohedronCover.FiniteMeridianSystem (4.9s)
+⚠ [8679/8724] Built ChallengeConsequences (8.2s)
+warning: ChallengeConsequences.lean:48:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:60:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:66:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:71:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:77:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:84:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:90:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:95:8: declaration uses `sorry`
+✔ [8681/8724] Built ClassicalComplexWPT.L1PowerSeries (7.0s)
+✔ [8682/8724] Built PermutohedronCover.GenericCriticalValues (11s)
+✔ [8683/8724] Built PermutohedronCover.Hyperplanes (11s)
+✔ [8684/8724] Built PermutohedronCover.NormPolynomial (10s)
+✔ [8685/8724] Built PermutohedronCover.CriticalValues (11s)
+✔ [8686/8724] Built PermutohedronCover.OddCriticalValues (12s)
+✔ [8687/8724] Built ClassicalComplexWPT.WeightedCoefficientMap (16s)
+✔ [8688/8724] Built PermutohedronCover.FourElement (6.0s)
+✔ [8689/8724] Built PermutohedronCover.OrderedRootCover (6.6s)
+✔ [8690/8724] Built ClassicalComplexWPT.WeightedEvaluation (4.4s)
+✔ [8691/8724] Built ClassicalComplexWPT.L1Division (26s)
+✔ [8692/8724] Built ClassicalComplexWPT.NormalizedCoefficients (6.7s)
+⚠ [8693/8724] Built PermutohedronCover.CoveringNumbers (10s)
+warning: PermutohedronCover/CoveringNumbers.lean:45:4: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:62:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:85:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:100:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [pairHyperplane, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij, hki, hkj] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8694/8724] Built ClassicalComplexWPT.WeightedGermEvaluation (2.9s)
+✔ [8695/8724] Built ClassicalComplexWPT.L1PolynomialEvaluation (2.0s)
+✔ [8696/8724] Built PermutohedronCover.DimensionOne (5.1s)
+✔ [8697/8724] Built PermutohedronCover.EvenReduction (5.4s)
+✔ [8698/8724] Built PermutohedronCover.RootCover (12s)
+✔ [8699/8724] Built PermutohedronCover.IntersectionBound (6.3s)
+✔ [8700/8724] Built PermutohedronCover.InfinityMonodromy (7.5s)
+✔ [8701/8724] Built PermutohedronCover.OrderedCoverTopology (7.6s)
+✔ [8702/8724] Built PermutohedronCover.MonodromyBasepoint (10s)
+✔ [8703/8724] Built PermutohedronCover.AnalyticNorm (4.8s)
+✔ [8704/8724] Built PermutohedronCover.HyperplaneBound (4.3s)
+✔ [8705/8724] Built PermutohedronCover.CurveGeometry (8.6s)
+✔ [8706/8724] Built PermutohedronCover.CurveConnectedness (4.1s)
+✔ [8707/8724] Built ClassicalComplexWPT.PreparationSequences (203s)
+✔ [8708/8724] Built ClassicalComplexWPT.PublicExistence (4.1s)
+✔ [8709/8724] Built ClassicalComplexWPT.PreparationUniqueness (9.7s)
+✔ [8710/8724] Built ClassicalComplexWPT.Main (1.7s)
+✔ [8711/8724] Built PermutohedronCover.WPTBridge (21s)
+✔ [8712/8724] Built PermutohedronCover.LocalBranchLifting (4.4s)
+✔ [8713/8724] Built PermutohedronCover.LocalMonodromy (7.1s)
+✔ [8714/8724] Built PermutohedronCover.EuclideanRamification (4.7s)
+✔ [8715/8724] Built PermutohedronCover.EuclideanLocalMonodromy (4.2s)
+✔ [8716/8724] Built PermutohedronCover.MonodromyContracts (4.3s)
+✔ [8717/8724] Built PermutohedronCover.FullMonodromy (4.7s)
+✔ [8718/8724] Built PermutohedronCover.GeometricConsequences (3.7s)
+✔ [8719/8724] Built PermutohedronCover.Main (3.9s)
+✔ [8720/8724] Built PermutohedronCover.Consequences (3.6s)
+✔ [8721/8724] Built PermutohedronCover (3.3s)
+✔ [8723/8724] Built PermutohedronSolution (3.3s)
+Build completed successfully (8724 jobs).
+ChallengeConsequences.lean:57: sorry (deliberate Challenge hole)
+ChallengeConsequences.lean:63: sorry (deliberate Challenge hole)
+ChallengeConsequences.lean:68: sorry (deliberate Challenge hole)
+ChallengeConsequences.lean:74: sorry (deliberate Challenge hole)
+ChallengeConsequences.lean:81: sorry (deliberate Challenge hole)
+ChallengeConsequences.lean:87: sorry (deliberate Challenge hole)
+ChallengeConsequences.lean:92: sorry (deliberate Challenge hole)
+ChallengeConsequences.lean:97: sorry (deliberate Challenge hole)
+ChallengeMonodromy.lean:51: sorry (deliberate Challenge hole)
+ChallengeMonodromy.lean:70: sorry (deliberate Challenge hole)
+PermutohedronChallenge.lean:66: sorry (deliberate Challenge hole)
+PermutohedronChallenge.lean:72: sorry (deliberate Challenge hole)
+PermutohedronChallenge.lean:78: sorry (deliberate Challenge hole)
+PermutohedronChallenge.lean:85: sorry (deliberate Challenge hole)
+PermutohedronChallenge.lean:91: sorry (deliberate Challenge hole)
+PermutohedronChallenge.lean:97: sorry (deliberate Challenge hole)
+PermutohedronChallenge.lean:102: sorry (deliberate Challenge hole)
+PermutohedronChallenge.lean:107: sorry (deliberate Challenge hole)
+Scanned 49 files; 0 unexpected findings; 18 Challenge proof holes.
+PASS: ChallengeConsequences.lean: frozen SHA256 c829ca01172ff7230346392351d1785aca6b750d96a7cd367935a8d4c244594e
+PASS: ChallengeMonodromy.lean: frozen SHA256 d7c3dae7ebad212485a743b47cf122eedecc866b776052d6531bcb320774df32
+PASS: PermutohedronChallenge.lean: frozen SHA256 ce77896efb1b112ca8128326072176ad5a70278de01d979b11fe107774ca7760
+PASS: all 3 configured Challenges match their recorded freezes
+⚠ [8700/8717] Replayed PermutohedronCover.CoveringNumbers
+warning: PermutohedronCover/CoveringNumbers.lean:45:4: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:62:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:85:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:100:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [pairHyperplane, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij, hki, hkj] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (8717 jobs).
+Command: lake env lean /tmp/permutohedron-axioms-bmck5bvd/Audit.lean
+⚠ [8700/8717] Replayed PermutohedronCover.CoveringNumbers
+warning: PermutohedronCover/CoveringNumbers.lean:45:4: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:62:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:85:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:100:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [pairHyperplane, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij, hki, hkj] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (8717 jobs).
+'PermutohedronCover.generic_vertex_cover_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.four_element_three_cover_pair_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.extremePoints_convexHull_vertexSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.coe_affineSpan_vertexSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.exists_affineHyperplane_of_isCoatom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.AffineHyperplane.exists_isCoatom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.dimension_one_intersectionCount_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.dimension_one_vertex_cover_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: PermutohedronCover.generic_vertex_cover_lower_bound: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.four_element_three_cover_pair_sums: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.extremePoints_convexHull_vertexSet: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.coe_affineSpan_vertexSet: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.exists_affineHyperplane_of_isCoatom: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.AffineHyperplane.exists_isCoatom: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.dimension_one_intersectionCount_eq_zero: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.dimension_one_vertex_cover_impossible: ['Classical.choice', 'Quot.sound', 'propext']
+Command: lake env lean /tmp/permutohedron-axioms-khgpdscg/Audit.lean
+⚠ [8700/8717] Replayed PermutohedronCover.CoveringNumbers
+warning: PermutohedronCover/CoveringNumbers.lean:45:4: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:62:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:85:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:100:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [pairHyperplane, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij, hki, hkj] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (8717 jobs).
+'PermutohedronCover.meridian_root_path_lifting_is_transposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PermutohedronCover.large_circle_root_path_lifting_is_nCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: PermutohedronCover.meridian_root_path_lifting_is_transposition: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.large_circle_root_path_lifting_is_nCycle: ['Classical.choice', 'Quot.sound', 'propext']
+Command: lake env lean /tmp/permutohedron-axioms-myvm3ixb/Audit.lean
+'PermutohedronCover.odd_hyperplane_vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.odd_vertex_cover_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.even_vertex_cover_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.distinct_critical_values_hyperplane_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PermutohedronCover.distinct_critical_values_cover_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PermutohedronCover.coordinate_vertex_cover_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.even_standard_vertex_cover_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.fiberPolynomial_at_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: PermutohedronCover.odd_hyperplane_vertex_bound: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.odd_vertex_cover_lower_bound: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.even_vertex_cover_lower_bound: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.distinct_critical_values_hyperplane_bound: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.distinct_critical_values_cover_lower_bound: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.coordinate_vertex_cover_exists: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.even_standard_vertex_cover_exists: ['Classical.choice', 'Quot.sound', 'propext']
+PASS: PermutohedronCover.fiberPolynomial_at_product: ['Classical.choice', 'Quot.sound', 'propext']
+Challenge SHA256: c829ca01172ff7230346392351d1785aca6b750d96a7cd367935a8d4c244594e
+Permitted package closure: Cli, LeanSearchClient, Qq, aesop, batteries, importGraph, mathlib, plausible, proofwidgets
+Command: /home/kbc.guest/.elan/toolchains/leanprover--lean4---v4.32.0/bin/lean --root=/tmp/permutohedron-challenge-isolation-tevtpbt_ /tmp/permutohedron-challenge-isolation-tevtpbt_/ChallengeConsequences.lean -o /tmp/permutohedron-challenge-isolation-tevtpbt_/ChallengeConsequences.olean
+/tmp/permutohedron-challenge-isolation-tevtpbt_/ChallengeConsequences.lean:48:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-tevtpbt_/ChallengeConsequences.lean:60:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-tevtpbt_/ChallengeConsequences.lean:66:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-tevtpbt_/ChallengeConsequences.lean:71:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-tevtpbt_/ChallengeConsequences.lean:77:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-tevtpbt_/ChallengeConsequences.lean:84:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-tevtpbt_/ChallengeConsequences.lean:90:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-tevtpbt_/ChallengeConsequences.lean:95:8: warning: declaration uses `sorry`
+PASS: copied Challenge compiled without project/WPT paths on LEAN_PATH
+Challenge SHA256: d7c3dae7ebad212485a743b47cf122eedecc866b776052d6531bcb320774df32
+Permitted package closure: Cli, LeanSearchClient, Qq, aesop, batteries, importGraph, mathlib, plausible, proofwidgets
+Command: /home/kbc.guest/.elan/toolchains/leanprover--lean4---v4.32.0/bin/lean --root=/tmp/permutohedron-challenge-isolation-x6n8qpt5 /tmp/permutohedron-challenge-isolation-x6n8qpt5/ChallengeMonodromy.lean -o /tmp/permutohedron-challenge-isolation-x6n8qpt5/ChallengeMonodromy.olean
+/tmp/permutohedron-challenge-isolation-x6n8qpt5/ChallengeMonodromy.lean:43:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-x6n8qpt5/ChallengeMonodromy.lean:53:8: warning: declaration uses `sorry`
+PASS: copied Challenge compiled without project/WPT paths on LEAN_PATH
+Challenge SHA256: ce77896efb1b112ca8128326072176ad5a70278de01d979b11fe107774ca7760
+Permitted package closure: Cli, LeanSearchClient, Qq, aesop, batteries, importGraph, mathlib, plausible, proofwidgets
+Command: /home/kbc.guest/.elan/toolchains/leanprover--lean4---v4.32.0/bin/lean --root=/tmp/permutohedron-challenge-isolation-xwu5304e /tmp/permutohedron-challenge-isolation-xwu5304e/PermutohedronChallenge.lean -o /tmp/permutohedron-challenge-isolation-xwu5304e/PermutohedronChallenge.olean
+/tmp/permutohedron-challenge-isolation-xwu5304e/PermutohedronChallenge.lean:63:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-xwu5304e/PermutohedronChallenge.lean:69:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-xwu5304e/PermutohedronChallenge.lean:75:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-xwu5304e/PermutohedronChallenge.lean:81:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-xwu5304e/PermutohedronChallenge.lean:88:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-xwu5304e/PermutohedronChallenge.lean:94:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-xwu5304e/PermutohedronChallenge.lean:100:8: warning: declaration uses `sorry`
+/tmp/permutohedron-challenge-isolation-xwu5304e/PermutohedronChallenge.lean:105:8: warning: declaration uses `sorry`
+PASS: copied Challenge compiled without project/WPT paths on LEAN_PATH
+PASS: all 3 independently configured Challenges compiled
+formalization.yaml contains no TEMPLATE values
+Cloning into '/tmp/permutohedron-final-schema-cache/source'...
+From https://github.com/mathlib-initiative/formalization.yaml
+ * branch            99c678e569c7c4c0772db297c5ddd5e4c9b6322e -> FETCH_HEAD
+HEAD is now at 99c678e Add project.description to formalization.yaml v0.4 (#23)
+Collecting attrs==26.1.0 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 1))
+  Using cached attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting certifi==2026.7.22 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 2))
+  Using cached certifi-2026.7.22-py3-none-any.whl.metadata (2.5 kB)
+Collecting charset-normalizer==3.5.1 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 3))
+  Using cached charset_normalizer-3.5.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (45 kB)
+Collecting check-jsonschema==0.37.0 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 4))
+  Downloading check_jsonschema-0.37.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting click==8.5.0 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 5))
+  Using cached click-8.5.0-py3-none-any.whl.metadata (2.6 kB)
+Collecting idna==3.19 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 6))
+  Using cached idna-3.19-py3-none-any.whl.metadata (9.2 kB)
+Collecting jsonschema==4.26.0 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 7))
+  Using cached jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting jsonschema-specifications==2025.9.1 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 8))
+  Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting referencing==0.37.0 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 9))
+  Using cached referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting regress==2026.9.1 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 10))
+  Downloading regress-2026.9.1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (2.1 kB)
+Collecting requests==2.34.2 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 11))
+  Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting rpds-py==2026.6.3 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 12))
+  Using cached rpds_py-2026.6.3-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (4.1 kB)
+Collecting ruamel.yaml==0.19.1 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 13))
+  Using cached ruamel_yaml-0.19.1-py3-none-any.whl.metadata (16 kB)
+Collecting urllib3==2.7.0 (from -r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 14))
+  Using cached urllib3-2.7.0-py3-none-any.whl.metadata (6.9 kB)
+Collecting typing-extensions>=4.4.0 (from referencing==0.37.0->-r /tmp/permutohedron-c1-7ca7f7a/source/verification/metadata-requirements.txt (line 9))
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Using cached attrs-26.1.0-py3-none-any.whl (67 kB)
+Using cached certifi-2026.7.22-py3-none-any.whl (136 kB)
+Using cached charset_normalizer-3.5.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (238 kB)
+Downloading check_jsonschema-0.37.0-py3-none-any.whl (383 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 383.2/383.2 kB 4.5 MB/s eta 0:00:00
+Using cached click-8.5.0-py3-none-any.whl (125 kB)
+Using cached idna-3.19-py3-none-any.whl (68 kB)
+Using cached jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Using cached referencing-0.37.0-py3-none-any.whl (26 kB)
+Downloading regress-2026.9.1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (607 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 607.0/607.0 kB 12.2 MB/s eta 0:00:00
+Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+Using cached rpds_py-2026.6.3-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (368 kB)
+Using cached ruamel_yaml-0.19.1-py3-none-any.whl (118 kB)
+Using cached urllib3-2.7.0-py3-none-any.whl (131 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Installing collected packages: urllib3, typing-extensions, ruamel.yaml, rpds-py, regress, idna, click, charset-normalizer, certifi, attrs, requests, referencing, jsonschema-specifications, jsonschema, check-jsonschema
+Successfully installed attrs-26.1.0 certifi-2026.7.22 charset-normalizer-3.5.1 check-jsonschema-0.37.0 click-8.5.0 idna-3.19 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 referencing-0.37.0 regress-2026.9.1 requests-2.34.2 rpds-py-2026.6.3 ruamel.yaml-0.19.1 typing-extensions-4.16.0 urllib3-2.7.0
+ok -- validation done
+From https://github.com/leanprover/lean4export
+ * branch            4e7915201d3f9f04470d9eae002fa695f7cdc589 -> FETCH_HEAD
+HEAD is now at 4e79152 chore: bump toolchain to v4.32.0 (#41)
+From https://github.com/leanprover/comparator
+ * branch            68a064109f01c08f47c8edc9f51d6a2bbffaa188 -> FETCH_HEAD
+HEAD is now at 68a0641 Merge pull request #55 from leanprover/uppies
+From https://github.com/robsimmons/nanoda_lib
+ * branch            68d5ca9db226849b41a6fff59d796ff19d0a8840 -> FETCH_HEAD
+HEAD is now at 68d5ca9 chore: even more misc. bounds checks
+go: github.com/zouuup/landrun@v0.1.18-0.20260723122309-811cfff51cea requires go >= 1.24.0; switching to go1.26.8
+Build completed successfully (15 jobs).
+Build completed successfully (6 jobs).
+    Finished `release` profile [optimized] target(s) in 0.26s
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 8639 file(s)
+Building ChallengeConsequences
+⚠ [8655/8656] Replayed ChallengeConsequences
+warning: ChallengeConsequences.lean:48:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:60:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:66:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:71:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:77:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:84:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:90:8: declaration uses `sorry`
+warning: ChallengeConsequences.lean:95:8: declaration uses `sorry`
+Build completed successfully (8656 jobs).
+Exporting #[Nat, String, String.mk, Char, Char.ofNat, List, Quot, Quot.mk, Quot.lift, Quot.ind, PermutohedronCover.generic_vertex_cover_lower_bound, PermutohedronCover.four_element_three_cover_pair_sums, PermutohedronCover.extremePoints_convexHull_vertexSet, PermutohedronCover.coe_affineSpan_vertexSet, PermutohedronCover.exists_affineHyperplane_of_isCoatom, PermutohedronCover.AffineHyperplane.exists_isCoatom, PermutohedronCover.dimension_one_intersectionCount_eq_zero, PermutohedronCover.dimension_one_vertex_cover_impossible, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList] from ChallengeConsequences
+Building PermutohedronSolution
+⚠ [8700/8717] Replayed PermutohedronCover.CoveringNumbers
+warning: PermutohedronCover/CoveringNumbers.lean:45:4: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:62:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:85:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:100:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [pairHyperplane, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij, hki, hkj] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (8717 jobs).
+Exporting #[Nat, String, String.mk, Char, Char.ofNat, List, Quot, Quot.mk, Quot.lift, Quot.ind, PermutohedronCover.generic_vertex_cover_lower_bound, PermutohedronCover.four_element_three_cover_pair_sums, PermutohedronCover.extremePoints_convexHull_vertexSet, PermutohedronCover.coe_affineSpan_vertexSet, PermutohedronCover.exists_affineHyperplane_of_isCoatom, PermutohedronCover.AffineHyperplane.exists_isCoatom, PermutohedronCover.dimension_one_intersectionCount_eq_zero, PermutohedronCover.dimension_one_vertex_cover_impossible, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList] from PermutohedronSolution
+Running nanoda kernel on solution
+Nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+From https://github.com/leanprover/lean4export
+ * branch            4e7915201d3f9f04470d9eae002fa695f7cdc589 -> FETCH_HEAD
+HEAD is now at 4e79152 chore: bump toolchain to v4.32.0 (#41)
+From https://github.com/leanprover/comparator
+ * branch            68a064109f01c08f47c8edc9f51d6a2bbffaa188 -> FETCH_HEAD
+HEAD is now at 68a0641 Merge pull request #55 from leanprover/uppies
+From https://github.com/robsimmons/nanoda_lib
+ * branch            68d5ca9db226849b41a6fff59d796ff19d0a8840 -> FETCH_HEAD
+HEAD is now at 68d5ca9 chore: even more misc. bounds checks
+go: github.com/zouuup/landrun@v0.1.18-0.20260723122309-811cfff51cea requires go >= 1.24.0; switching to go1.26.8
+Build completed successfully (15 jobs).
+Build completed successfully (6 jobs).
+    Finished `release` profile [optimized] target(s) in 0.03s
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 8639 file(s)
+Building ChallengeMonodromy
+⚠ [8655/8656] Replayed ChallengeMonodromy
+warning: ChallengeMonodromy.lean:43:8: declaration uses `sorry`
+warning: ChallengeMonodromy.lean:53:8: declaration uses `sorry`
+Build completed successfully (8656 jobs).
+Exporting #[Nat, String, String.mk, Char, Char.ofNat, List, Quot, Quot.mk, Quot.lift, Quot.ind, PermutohedronCover.meridian_root_path_lifting_is_transposition, PermutohedronCover.large_circle_root_path_lifting_is_nCycle, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList] from ChallengeMonodromy
+Building PermutohedronSolution
+⚠ [8700/8717] Replayed PermutohedronCover.CoveringNumbers
+warning: PermutohedronCover/CoveringNumbers.lean:45:4: Try `simp at hi` instead of `simpa using hi`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:62:2: Try `simp at hc` instead of `simpa using hc`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: PermutohedronCover/CoveringNumbers.lean:85:10: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij] at hi
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:100:24: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [pairHyperplane, P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̵hij, hki, hkj] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: PermutohedronCover/CoveringNumbers.lean:151:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Build completed successfully (8717 jobs).
+Exporting #[Nat, String, String.mk, Char, Char.ofNat, List, Quot, Quot.mk, Quot.lift, Quot.ind, PermutohedronCover.meridian_root_path_lifting_is_transposition, PermutohedronCover.large_circle_root_path_lifting_is_nCycle, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList] from PermutohedronSolution
+uncaught exception: Challenge and solution theorem statement do not match: 'PermutohedronCover.meridian_root_path_lifting_is_transposition'
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 15min 4.667s
+CPU time consumed: 24min 17.895s
+Memory peak: 256.0K
+Memory swap peak: 0B

@@ -1,0 +1,25 @@
+name = "PermutohedronCover"
+version = "0.1.0"
+defaultTargets = ["PermutohedronCover", "PermutohedronChallenge", "PermutohedronSolution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "81a5d257c8e410db227a6665ed08f64fea08e997"
+
+[[require]]
+name = "ClassicalComplexWPT"
+git = "https://github.com/BochaoKong/classical-complex-wpt.git"
+rev = "b4a7273fe5c9752753c52e10494097569089642d"
+
+[[lean_lib]]
+name = "PermutohedronCover"
+globs = ["PermutohedronCover", "PermutohedronCover.+"]
+
+[[lean_lib]]
+name = "PermutohedronChallenge"
+roots = ["PermutohedronChallenge"]
+
+[[lean_lib]]
+name = "PermutohedronSolution"
+roots = ["PermutohedronSolution"]

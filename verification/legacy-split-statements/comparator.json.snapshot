@@ -1,0 +1,21 @@
+{
+  "challenge_module": "PermutohedronChallenge",
+  "solution_module": "PermutohedronSolution",
+  "theorem_names": [
+    "PermutohedronCover.odd_hyperplane_vertex_bound",
+    "PermutohedronCover.odd_vertex_cover_lower_bound",
+    "PermutohedronCover.even_vertex_cover_lower_bound",
+    "PermutohedronCover.distinct_critical_values_hyperplane_bound",
+    "PermutohedronCover.distinct_critical_values_cover_lower_bound",
+    "PermutohedronCover.coordinate_vertex_cover_exists",
+    "PermutohedronCover.even_standard_vertex_cover_exists",
+    "PermutohedronCover.fiberPolynomial_at_product"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

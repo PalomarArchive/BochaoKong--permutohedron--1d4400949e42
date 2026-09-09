@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PermutohedronCover.coordinate_vertex_cover_exists",
+    "PermutohedronCover.even_standard_vertex_cover_exists",
+    "PermutohedronCover.fiberPolynomial_at_product"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

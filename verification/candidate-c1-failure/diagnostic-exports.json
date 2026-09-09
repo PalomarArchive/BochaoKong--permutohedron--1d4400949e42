@@ -1,0 +1,16 @@
+[
+  {
+    "module": "ChallengeMonodromy",
+    "path": "/tmp/permutohedron-c1-7ca7f7a/results/monodromy-mismatch/ChallengeMonodromy.export",
+    "bytes": 76278993,
+    "sha256": "d39eb3d3ad2ed141aec433dc5cada3ff99a089e0962a22374452495b4edea150",
+    "exit_code": 0
+  },
+  {
+    "module": "PermutohedronSolution",
+    "path": "/tmp/permutohedron-c1-7ca7f7a/results/monodromy-mismatch/PermutohedronSolution.export",
+    "bytes": 343982374,
+    "sha256": "d3f5e46b01580bacc1910823457ab47ff6582476fe88bfc8c30f68bce3826733",
+    "exit_code": 0
+  }
+]

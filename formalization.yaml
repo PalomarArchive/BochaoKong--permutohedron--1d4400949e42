@@ -1,0 +1,446 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/99c678e569c7c4c0772db297c5ddd5e4c9b6322e/schema/formalization.schema.json
+# Confirmed human attribution; proof verification remains commit-specific.
+version: v0.4
+
+project:
+  name: To cover a permutohedron
+  description: >-
+    This Lean 4 formalization of Kong and Zeng's To cover a permutohedron (arXiv:2509.13877v3,
+    9 April 2026) determines the minimum number of affine hyperplanes needed to cover the
+    permutation vertices of (1,...,n), excluding the hyperplane containing every vertex.
+    The exact answer is n for odd n at least 3, and n-1 for even n at least 4. It also proves that
+    an arbitrary injective real tuple of length n at least 2 has the sharp hyperplane intersection bound (n-1)!
+    when its n-1 signed critical values are distinct. Genuine polynomial-root path lifting
+    establishes local transpositions and the cycle at infinity, with explicit corrections
+    to the source's loop hypotheses. A symmetric polynomial norm replaces the paper's
+    general Bezout step. One independent Challenge and one Comparator configuration cover
+    all eighteen results, including sharp constructions, generic and four-element
+    consequences, and the connection with convex vertices and arbitrary affine hyperplanes.
+  authors:
+  - Bochao Kong
+  responsible_maintainers:
+  - Bochao Kong
+  license: Apache-2.0
+  authorship_note: >-
+    Bochao Kong directed the formalization and explicitly confirmed his role as
+    its human formalization author and responsible maintainer. Codex generated
+    the Lean development and agent audits under his task specification, with
+    its contributions disclosed under automation. Paper authorship is recorded
+    separately below. This attribution does not assert human mathematical review
+    or source-author endorsement of the formalization or its source repairs.
+
+repository:
+  role: substantive-development
+
+classification:
+  arxiv: [math.CO]
+  msc2020: [52B05]
+
+sources:
+- title: To cover a permutohedron
+  authors: [Bochao Kong, Ji Zeng]
+  id: https://arxiv.org/abs/2509.13877v3
+  type: paper
+  location: arXiv:2509.13877v3, 9 April 2026; Theorem 1, Corollary 2, Theorem 3, Claims 4 and 5
+  relationship: adapts
+  license: CC-BY-4.0
+  author_endorsement: other
+  note: >-
+    Source-based formalization preserving the analytic monodromy mechanism. Claim 4 is stated for transported
+    small meridians; Claim 5 uses an explicit positively oriented once-traversed circle. The proof replaces
+    the paper’s general Bézout step by a checked symmetric polynomial norm, weighted-degree estimate,
+    nonvanishing, and local vanishing-order count. SOURCE_REPAIRS.md records all changes and clarifications.
+    Source-author endorsement has not been established.
+- title: Covering the permutohedron by affine hyperplanes
+  authors: [Gábor Hegedüs, Gyula Károlyi]
+  id: https://arxiv.org/abs/2305.06202v3
+  type: paper
+  location: Reduction after Conjecture 6; Acta Mathematica Hungarica 174 (2024), 453–461
+  relationship: adapts
+  note: >-
+    The finite-facet even-dimensional reduction is implemented in EvenReduction.lean, including the correction
+    of the cited facet equation from x_j−1 to x_j−n. Its application is supplied in Main.lean.
+
+related_formalizations: []
+prior_formalization_search:
+  date: '2026-09-09'
+  queries:
+  - '"permutohedron" "Kong" "Lean" formalization'
+  - '"To cover a permutohedron" formalization Lean'
+  - site.github.com permutohedron Lean theorem
+  result: >-
+    No prior formalization of the requested paper was identified in these web
+    searches. This is a limited indexed search, not proof that none exists.
+    Unrelated polyhedral-geometry Lean projects were not treated as formalizations
+    of the source results. The reused WPT library is recorded separately below.
+
+status:
+  completion: COMPLETE_WITH_DOCUMENTED_SOURCE_REPAIRS
+  scope: >-
+    Theorem 1; both parity cases of Corollary 2; Theorem 3 and its covering consequence; repaired Claims
+    4 and 5; both sharp constructions; the generic-tuples and four-element consequences; exact convex-vertex,
+    affine-span, arbitrary-hyperplane, and dimension-one bridges. Every selected declaration has a checked
+    implementation and is stated in one independent Mathlib-only Challenge; comparator.json selects all eighteen.
+    Their implementations were verified in the earlier split configuration; consolidation
+    preserves their mathematical content. Exact-commit verification is recorded separately.
+  # Counts and axiom lists below come from the actual complete C2 audit.
+  proof_status_note: >-
+    The complete C2 source scan found zero unexpected findings across 49 committed Lean files and eighteen
+    deliberate Challenge theorem holes. All eighteen actual theorem closures use exactly propext,
+    Classical.choice, and Quot.sound. Every configuration passed independent replay; see
+    verification/candidate-c2-complete/. The failed C1 comparison remains preserved separately.
+  main_results:
+  - declaration: PermutohedronCover.odd_hyperplane_vertex_bound
+    file: PermutohedronCover/Main.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.odd_vertex_cover_lower_bound
+    file: PermutohedronCover/Main.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.even_vertex_cover_lower_bound
+    file: PermutohedronCover/Main.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.distinct_critical_values_hyperplane_bound
+    file: PermutohedronCover/Main.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.distinct_critical_values_cover_lower_bound
+    file: PermutohedronCover/Main.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.coordinate_vertex_cover_exists
+    file: PermutohedronCover/CoveringNumbers.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.even_standard_vertex_cover_exists
+    file: PermutohedronCover/CoveringNumbers.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.fiberPolynomial_at_product
+    file: PermutohedronCover/SymmetricPolynomials.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.meridian_root_path_lifting_is_transposition
+    file: PermutohedronCover/MonodromyContracts.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.large_circle_root_path_lifting_is_nCycle
+    file: PermutohedronCover/MonodromyContracts.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.generic_vertex_cover_lower_bound
+    file: PermutohedronCover/Consequences.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.four_element_three_cover_pair_sums
+    file: PermutohedronCover/Consequences.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.extremePoints_convexHull_vertexSet
+    file: PermutohedronCover/ConvexVertices.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.coe_affineSpan_vertexSet
+    file: PermutohedronCover/Hyperplanes.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.exists_affineHyperplane_of_isCoatom
+    file: PermutohedronCover/Hyperplanes.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.AffineHyperplane.exists_isCoatom
+    file: PermutohedronCover/Hyperplanes.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.dimension_one_intersectionCount_eq_zero
+    file: PermutohedronCover/DimensionOne.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: PermutohedronCover.dimension_one_vertex_cover_impossible
+    file: PermutohedronCover/DimensionOne.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+
+automation:
+  methods:
+  - method: agent
+    models: [GPT-6]
+    framework: Codex desktop native multi-agent collaboration
+    tool_setup: >-
+      Native agents divide source auditing, Lean implementation, statement
+      auditing, integration, and independent verification, with explicit file
+      ownership. Local Lean/Lake compilation and pinned external validators
+      are used when available. The prohibited auto-math and pro-math-iteration
+      skills are not used.
+    cost:
+      wall_time: Total parallel effort not measured; complete C2 verification took 34 minutes 31.027 seconds
+      spend_usd: Not tracked
+      hardware: macOS arm64 development host; existing Linux aarch64 Lima verification VM (8 CPUs,
+        16 GiB); hosted AI inference
+    prompting_notes: >-
+      The original task prompt is not published. The mathematical scope,
+      source corrections, proof architecture, and verification requirements
+      are documented in the reader guide, theorem map, and verification guide.
+  spend_usd: Not tracked
+  notes: >-
+    AI-generated code and audits require the same kernel, statement-fidelity,
+    dependency, and replay checks as other proof sources. Agent review is not
+    represented as human mathematical review or peer review.
+
+fidelity:
+  divergences: >-
+    Claims 4 and 5 use repaired precise loop hypotheses: transported small meridians and a once-traversed
+    large positive circle. Inversion orientation, adjacent-extrema indexing, compatible meridian access
+    paths, and the cited even-facet typo are explicitly documented. The source’s Bézout argument is replaced
+    by the checked symmetric-norm and vanishing-order proof; no general Bézout theorem is claimed. Dimension
+    one is separately proved. The mathematical source-repair counterexamples are documented; their entire
+    counterexample arguments are not separately advertised as formalized. The verified completion status
+    is COMPLETE_WITH_DOCUMENTED_SOURCE_REPAIRS.
+
+review:
+  status: agent-reviewed
+  reviewers: []
+  notes: >-
+    Independent AI agents audited source fidelity, statement meanings, hypotheses, geometric bridges,
+    and proof dependencies. Human mathematical review, paper-author verification, and peer review are
+    not claimed. STATEMENT_AUDIT.md and SOURCE_REPAIRS.md record the audited scope and corrections.
+
+alignment:
+  namespace: PermutohedronCover
+  inventory: PAPER_THEOREM_MAP.md
+  note: All following declarations are implemented. The sole comparator.json selects the
+    principal results, repaired monodromy claims, additional consequences, and geometric bridges.
+    READER_GUIDE.md explains all eighteen contracts and their hypotheses in ordinary mathematics.
+  statements:
+  - source: Theorem 1
+    lean: PermutohedronCover.odd_hyperplane_vertex_bound
+    status: proved; selected in comparator.json
+    module: PermutohedronCover.Main
+  - source: Corollary 2, odd case
+    lean: PermutohedronCover.odd_vertex_cover_lower_bound
+    status: proved; selected in comparator.json
+    module: PermutohedronCover.Main
+  - source: Corollary 2, even case
+    lean: PermutohedronCover.even_vertex_cover_lower_bound
+    status: proved; selected in comparator.json
+    module: PermutohedronCover.Main
+  - source: Theorem 3, intersection bound
+    lean: PermutohedronCover.distinct_critical_values_hyperplane_bound
+    status: proved; selected in comparator.json
+    module: PermutohedronCover.Main
+  - source: Theorem 3, covering consequence
+    lean: PermutohedronCover.distinct_critical_values_cover_lower_bound
+    status: proved; selected in comparator.json
+    module: PermutohedronCover.Main
+  - source: Claim 4, repaired transported-small-meridian formulation
+    lean: PermutohedronCover.meridian_root_path_lifting_is_transposition
+    status: proved; selected in comparator.json
+    module: PermutohedronCover.MonodromyContracts
+  - source: Claim 5, explicit positive once-traversed large circle
+    lean: PermutohedronCover.large_circle_root_path_lifting_is_nCycle
+    status: proved; selected in comparator.json
+
+    module: PermutohedronCover.MonodromyContracts
+  - source: Generic-tuples consequence
+    lean: PermutohedronCover.generic_vertex_cover_lower_bound
+    module: PermutohedronCover.Consequences
+    status: proved; selected in comparator.json
+  - source: Four-element consequence
+    lean: PermutohedronCover.four_element_three_cover_pair_sums
+    module: PermutohedronCover.Consequences
+    status: proved; selected in comparator.json
+  - source: Coordinate sharp construction
+    lean: PermutohedronCover.coordinate_vertex_cover_exists
+    module: PermutohedronCover.CoveringNumbers
+    status: proved; selected in comparator.json
+  - source: Even sharp construction
+    lean: PermutohedronCover.even_standard_vertex_cover_exists
+    module: PermutohedronCover.CoveringNumbers
+    status: proved; selected in comparator.json
+reused_formal_libraries:
+- name: Mathlib
+  id: https://github.com/leanprover-community/mathlib4
+  revision: 81a5d257c8e410db227a6665ed08f64fea08e997
+  note: Exact public source pin and imported closure audited in the complete C2 run.
+- name: ClassicalComplexWPT
+  id: https://github.com/BochaoKong/classical-complex-wpt
+  revision: b4a7273fe5c9752753c52e10494097569089642d
+  note: >-
+    Verified pinned source of classical complex-analytic Weierstrass
+    preparation for local quadratic ramification. The original sibling
+    workspace is read-only. Dependency and interface verification are recorded
+    in WPT_DEPENDENCY_AUDIT.md; no unchecked theorem is credited as proved here.
+
+verification:
+  status: Exact-commit evidence required; see VERIFICATION.md and published verification releases
+  historical_verified_commit: ae3d13659e04d886bf702e3dfa5249d750300f5c
+  historical_complete_evidence: verification/candidate-c2-complete/README.md
+  evidence: VERIFICATION.md
+  metadata_schema: verification/metadata-schema.md
+  active_entry_count: 1
+  statement_audit: STATEMENT_AUDIT.md
+  reader_guide: READER_GUIDE.md
+  limitations: >-
+    Mechanical verification covers the repaired source formulations and the symmetric-norm proof.
+    It does not prove the literal overbroad loop claims, a general Bezout theorem, or the explanatory
+    counterexamples in SOURCE_REPAIRS.md. Historical C2/C3 evidence is tied to its recorded commits;
+    a consolidated candidate requires its own exact-commit run and receipt. Human attribution and
+    review are separate factual declarations, not consequences of a successful kernel check.
+  human_steps_remaining:
+  - Record only actual human mathematical review and source-author endorsement.
+  - Submit comparator.json at the published verified commit and decide on registration after reading the review.
+  configurations:
+  - path: comparator.json
+    challenge_module: PermutohedronChallenge
+    solution_module: PermutohedronSolution
+    declaration_count: 18
+    required_checks: Comparator; independent NanoDa and Lean replay; standard-three axiom audit; isolated Challenge
+  unique_module_names_note: The project uses PermutohedronChallenge and PermutohedronSolution to
+    avoid generic Challenge/Solution module names exported by the WPT dependency.
+acknowledgements: >-
+  Lean, Mathlib, and ClassicalComplexWPT supply proof infrastructure. Kong and
+  Zeng authored the principal mathematical source; Hegedüs and Károlyi authored
+  the cited reduction source. Source papers and reused code retain their own
+  licenses and attributions.
+
+development_verification:
+  status: Historical three-foundation development subset; not the complete C2 certificate
+  source_snapshot: verification/development-foundations/snapshot-hashes.json
+  evidence: verification/development-foundations/README.md
+  archived_config: verification/development-foundations/foundations.json.snapshot
+  declarations:
+  - PermutohedronCover.coordinate_vertex_cover_exists
+  - PermutohedronCover.even_standard_vertex_cover_exists
+  - PermutohedronCover.fiberPolynomial_at_product
+  actual_checks: Linux Solution build; Comparator; independent NanoDa replay; Lean replay;
+    per-theorem axiom audit; isolated Mathlib-only Challenge
+  per_theorem_axioms: [propext, Classical.choice, Quot.sound]
+  limitation: Hash-identified development snapshot, not a committed clean-checkout reproduction.
+    At that earlier stage, numbered source results and the full configuration were still pending.
+
+first_committed_candidate:
+  commit: 7ca7f7a21da74b1f5ae9199cbff2441077ee4b27
+  status: FAILED_MONODROMY_STATEMENT_COMPARISON
+  evidence: verification/candidate-c1-failure/README.md
+  passed: Fresh dependency restoration; full 8724-job build; eighteen standard-axiom closures;
+    three frozen Mathlib-only Challenges; both metadata validators; eight consequence and eight main
+    targets accepted by Comparator, NanoDa, and Lean replay in protected C1 runs.
+  failure: Structural type mismatch for meridian_root_path_lifting_is_transposition before replay.
+  correction: Align implementation imports for definitionally equal complex-topology arguments and move
+    the existing positiveCircleLoop definition verbatim before circleLoop to align generated proof auxiliaries;
+    preserve the frozen Challenge. The corrected complete C2 run passed.
+
+complete_corrected_candidate:
+  commit: ae3d13659e04d886bf702e3dfa5249d750300f5c
+  status: PASS
+  evidence: verification/candidate-c2-complete/README.md
+  result: verification/candidate-c2-complete/result.json
+  actual_shell_exit_code: 0
+  full_build_jobs: 8724
+  documentation_build_jobs: 26350
+  selected_declarations: 18
+  configurations_accepted: 3
+  committed_source_files_rehashed_unchanged: 175
+  project_documentation_pages: 45
+  raw_log_sha256: 83792e5f441df5b1d77200bee38a720ed02d5ca5090b74e8838da6e9817e978f
+  provenance: Fresh Git checkout and public pinned dependency sources; WPT and project artifacts built
+    afresh; only pinned Mathlib closure build artifacts use private OverlayFS caches; original sibling
+    projects unavailable and untouched. Source, dependency, tool, metadata, and documentation evidence retained.

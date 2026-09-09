@@ -1,0 +1,28 @@
+Command: lake env lean /tmp/PermutohedronAllPublicAxioms.lean
+Import: PermutohedronSolution
+Exit code: 0
+
+'PermutohedronCover.odd_hyperplane_vertex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.odd_vertex_cover_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.even_vertex_cover_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.distinct_critical_values_hyperplane_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PermutohedronCover.distinct_critical_values_cover_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PermutohedronCover.coordinate_vertex_cover_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.even_standard_vertex_cover_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.fiberPolynomial_at_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.meridian_root_path_lifting_is_transposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PermutohedronCover.large_circle_root_path_lifting_is_nCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.generic_vertex_cover_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.four_element_three_cover_pair_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.extremePoints_convexHull_vertexSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.coe_affineSpan_vertexSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.exists_affineHyperplane_of_isCoatom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.AffineHyperplane.exists_isCoatom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.dimension_one_intersectionCount_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PermutohedronCover.dimension_one_vertex_cover_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
